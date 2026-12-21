@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 290 62" width="290" height="62" role="img" aria-label="Tiruchengode Co-operative Bank">
+  <rect x="2" y="7" width="48" height="48" rx="8" fill="#e41e2f"/>
+  <path d="M26 16L13 24.5h26L26 16z" fill="#ffffff"/>
+  <rect x="16" y="27" width="3.5" height="12" rx="1" fill="#ffffff"/>
+  <rect x="24.25" y="27" width="3.5" height="12" rx="1" fill="#ffffff"/>
+  <rect x="32.5" y="27" width="3.5" height="12" rx="1" fill="#ffffff"/>
+  <rect x="13" y="41" width="26" height="3.2" rx="1" fill="#ffffff"/>
+  <text x="61" y="29" font-family="'Merriweather Sans', 'DM Sans', Arial, sans-serif" font-size="18.5" font-weight="800" fill="#252638" letter-spacing="-0.2">TIRUCHENGODE</text>
+  <text x="61" y="47" font-family="'DM Sans', Arial, sans-serif" font-size="12.5" font-weight="700" fill="#e41e2f" letter-spacing="0.6">CO-OPERATIVE BANK</text>
+</svg>

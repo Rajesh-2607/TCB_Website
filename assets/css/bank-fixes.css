@@ -1,0 +1,446 @@
+/* Tiruchengode Co-operative Bank — Alignment & Layout Polish
+   Preserves original WhiteHall template palette (#e41e2f, #252638), fonts & structure */
+
+/* ---------- Header: single-row vertical alignment on desktop ---------- */
+@media (min-width: 1200px) {
+  .main-header .header-lower .outer-box,
+  .main-header .sticky-header .outer-box {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: nowrap;
+  }
+
+  .main-header .header-lower .outer-box::after,
+  .main-header .sticky-header .outer-box::after {
+    display: none;
+  }
+
+  .main-header .logo-box,
+  .main-header .sticky-header .logo-box {
+    float: none !important;
+    flex: 0 0 auto;
+    padding: 14px 0px;
+    margin-right: 18px;
+  }
+
+  .main-header .logo-box .logo,
+  .main-header .sticky-header .logo-box .logo {
+    margin: 0;
+  }
+
+  .main-header .logo-box img,
+  .main-header .sticky-header .logo-box img {
+    display: block;
+    height: 46px;
+    width: auto;
+    max-width: none !important;
+  }
+
+  .main-header .menu-area,
+  .main-header .sticky-header .menu-area {
+    float: none !important;
+    flex: 1 1 auto;
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    flex-wrap: nowrap;
+    min-width: 0;
+  }
+
+  .main-header .menu-area .main-menu,
+  .main-header .sticky-header .main-menu {
+    float: none !important;
+    flex: 0 1 auto;
+  }
+
+  .main-header .main-menu .navigation {
+    display: flex;
+    align-items: center;
+    flex-wrap: nowrap;
+  }
+
+  .main-header .main-menu .navigation > li {
+    float: none !important;
+    padding: 26px 0px;
+    margin: 0px 10px;
+    flex: 0 0 auto;
+  }
+
+  .main-header .main-menu .navigation > li > a {
+    white-space: nowrap;
+    font-size: 13.5px;
+    line-height: 28px;
+  }
+
+  .main-header .main-menu .navigation > li.dropdown > a {
+    padding-right: 16px;
+  }
+
+  .main-header .sticky-header .main-menu .navigation > li {
+    padding: 22px 0px;
+  }
+
+  .main-header .menu-right-content {
+    float: none !important;
+    flex: 0 0 auto;
+    display: flex;
+    align-items: center;
+    flex-wrap: nowrap;
+    margin-left: 16px;
+    padding-left: 16px;
+    margin-top: 0 !important;
+    white-space: nowrap;
+  }
+
+  .main-header .menu-right-content .language-box {
+    float: none !important;
+    padding: 0;
+    margin-right: 14px;
+    display: flex;
+    align-items: center;
+  }
+
+  .main-header .menu-right-content .other-option {
+    float: none !important;
+    display: flex;
+    align-items: center;
+    margin: 0;
+  }
+}
+
+/* Slightly wider logo room in top bar on desktop */
+.main-header .header-top .weathre-box a,
+.main-header .header-down .weathre-box a {
+  padding-right: 0px !important;
+}
+
+.main-header .header-top .weathre-box a::before,
+.main-header .header-down .weathre-box a::before {
+  display: none !important;
+}
+
+.main-header.style-two .header-top .top-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+}
+
+.main-header.style-two .header-top .left-column,
+.main-header.style-two .header-top .right-column {
+  float: none !important;
+  display: flex;
+  align-items: center;
+}
+
+/* Remove floating clearfix side-effect on header-down */
+.main-header .header-down .inner-box {
+  display: flex !important;
+  align-items: center;
+  padding: 0px !important;
+  height: 48px;
+  overflow: hidden;
+  border-radius: 0px 0px 5px 5px;
+}
+
+.main-header .header-down .update-box {
+  position: static !important;
+  flex: 0 0 auto;
+  height: 48px;
+}
+
+.main-header .header-down .update-box h6 {
+  display: flex !important;
+  align-items: center;
+  height: 48px;
+  margin: 0;
+  padding: 0px 20px !important;
+  white-space: nowrap;
+  font-size: 13px;
+  line-height: 48px;
+}
+
+.main-header .header-down .update-box h6 i {
+  top: 0 !important;
+  font-size: 16px;
+  margin-right: 8px;
+}
+
+.main-header .header-down .live-news {
+  position: relative;
+  flex: 1 1 auto;
+  min-width: 0;
+  height: 48px;
+  padding: 0px 62px 0px 18px !important;
+  overflow: hidden;
+}
+
+.main-header .header-down .news-carousel {
+  padding-right: 0 !important;
+  position: static;
+}
+
+.main-header .header-down .live-news .text p {
+  line-height: 48px !important;
+  height: 48px;
+  margin: 0;
+  font-size: 14.5px;
+  color: #3d3f52;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.main-header .header-down .owl-nav {
+  position: absolute;
+  top: 50% !important;
+  right: 10px !important;
+  transform: translateY(-50%);
+  width: 50px;
+  height: 24px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin: 0;
+}
+
+.main-header .header-down .owl-nav .owl-prev,
+.main-header .header-down .owl-nav .owl-next {
+  line-height: 24px;
+  font-size: 18px;
+}
+
+.main-header .header-down .weathre-box {
+  position: static !important;
+  flex: 0 0 auto;
+  height: 48px;
+  display: flex;
+  align-items: center;
+  padding: 0px 20px 0px 16px;
+  border-left: 1px solid #e3e5ee;
+  white-space: nowrap;
+}
+
+.main-header .header-down .weathre-box i {
+  top: 0 !important;
+  margin-right: 8px;
+  font-size: 15px;
+  color: #e41e2f;
+}
+
+.main-header .header-down .weathre-box a {
+  font-size: 14px;
+  font-weight: 500;
+  color: #252638;
+}
+
+/* ---------- Hero Banner balanced framing ---------- */
+.banner-section.style-two .banner-carousel .slide-item {
+  padding: 315px 0px 160px 0px;
+}
+
+.banner-section.style-two .banner-carousel .slide-item::before {
+  background: #141522;
+  opacity: 0.56;
+}
+
+.banner-section.style-two .banner-carousel .content-box h1 {
+  font-size: 64px;
+  line-height: 70px;
+  margin-bottom: 22px;
+  padding-bottom: 18px;
+}
+
+.banner-section.style-two .banner-carousel .content-box p {
+  max-width: 760px;
+  margin: 0 auto 30px auto;
+  font-size: 18px;
+  line-height: 29px;
+}
+
+/* ---------- About section: centered red quote circle & clean image framing ---------- */
+.about-style-two {
+  min-height: 760px;
+  overflow: hidden;
+}
+
+.about-style-two .image-layer .image-2 {
+  left: 0;
+  bottom: 0;
+  width: 44%;
+  max-width: 620px;
+  height: 330px;
+  overflow: hidden;
+  border-radius: 0 10px 0 0;
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.08);
+}
+
+.about-style-two .image-layer .image-2 img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 20%;
+}
+
+.about-style-two .quote-box {
+  padding: 10px 24px 0px 0px;
+  display: flex;
+  justify-content: center;
+}
+
+.about-style-two .quote-box .inner-box {
+  width: 420px;
+  height: 420px;
+  border-radius: 50%;
+  padding: 58px 56px;
+  display: flex !important;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-start;
+  text-align: left;
+  box-sizing: border-box;
+  box-shadow: 0 18px 40px rgba(228, 30, 47, 0.22);
+}
+
+.about-style-two .quote-box .inner-box .icon-box {
+  font-size: 46px;
+  line-height: 46px;
+  margin-bottom: 14px;
+}
+
+.about-style-two .quote-box .inner-box p {
+  font-size: 17px;
+  line-height: 28px;
+  margin-bottom: 16px;
+  font-weight: 400;
+}
+
+.about-style-two .quote-box .inner-box h4 {
+  font-size: 20px;
+  line-height: 26px;
+  margin-bottom: 4px;
+}
+
+.about-style-two .quote-box .inner-box .designation {
+  font-size: 14px;
+  line-height: 22px;
+  opacity: 0.92;
+}
+
+.about-style-two .content_block_4 .sec-title h2 {
+  font-size: 40px;
+  line-height: 48px;
+}
+
+.about-style-two .content_block_4 .content-box .left-column .list li {
+  line-height: 24px;
+  margin-bottom: 10px;
+}
+
+.about-style-two .content_block_4 .content-box .right-column .hostory-slide .single-item {
+  margin-bottom: 24px;
+}
+
+.about-style-two .content_block_4 .content-box .right-column .hostory-slide .single-item h5 {
+  margin-bottom: 10px;
+}
+
+.about-style-two .content_block_4 .content-box .right-column .hostory-slide .single-item p {
+  line-height: 24px;
+}
+
+@media (max-width: 1199px) {
+  .about-style-two .image-layer .image-2 {
+    display: none;
+  }
+
+  .about-style-two .quote-box {
+    padding: 0 0 40px 0;
+  }
+}
+
+@media (max-width: 767px) {
+  .about-style-two .quote-box .inner-box {
+    width: 100%;
+    max-width: 360px;
+    height: auto;
+    min-height: 280px;
+    border-radius: 16px;
+    padding: 36px 28px;
+  }
+
+  .about-style-two .content_block_4 .sec-title h2 {
+    font-size: 30px;
+    line-height: 36px;
+  }
+}
+
+/* ---------- Consistent image cover inside cards ---------- */
+.service-block-two .inner-box .image-box img,
+.explore-block-two .inner-box .image-box img,
+.news-block-two .inner-box .image-box img,
+.team-block-one .inner-box .image-box img {
+  width: 100%;
+  object-fit: cover;
+}
+
+.service-block-two .inner-box .text h4 {
+  font-size: 19px;
+  line-height: 26px;
+}
+
+/* ---------- Footer logo clean sizing ---------- */
+.footer-top-two .logo-widget .footer-logo img,
+.footer-top .footer-logo img {
+  max-width: 240px !important;
+  height: auto;
+  width: 100%;
+}
+
+/* ---------- Mobile & Tablet polish ---------- */
+@media (max-width: 1199px) {
+  .main-header .logo-box img,
+  .main-header .sticky-header .logo-box img {
+    height: 42px;
+    width: auto;
+  }
+
+  .main-header .header-down .weathre-box {
+    display: none;
+  }
+
+  .banner-section.style-two .banner-carousel .slide-item {
+    padding: 255px 0px 125px 0px;
+  }
+
+  .banner-section.style-two .banner-carousel .content-box h1 {
+    font-size: 46px;
+    line-height: 52px;
+  }
+}
+
+@media (max-width: 767px) {
+  .main-header .header-down .update-box h6 {
+    padding: 0px 12px !important;
+    font-size: 11px;
+  }
+
+  .main-header .header-down .live-news .text p {
+    font-size: 13px;
+  }
+
+  .banner-section.style-two .banner-carousel .slide-item {
+    padding: 225px 0px 95px 0px;
+  }
+
+  .banner-section.style-two .banner-carousel .content-box h1 {
+    font-size: 34px;
+    line-height: 40px;
+  }
+
+  .banner-section.style-two .banner-carousel .content-box p {
+    font-size: 15px;
+    line-height: 24px;
+  }
+}

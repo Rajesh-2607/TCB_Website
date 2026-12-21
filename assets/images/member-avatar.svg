@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 80" width="80" height="80" role="img" aria-label="Member icon">
+  <circle cx="40" cy="40" r="40" fill="#e41e2f"/>
+  <path d="M40 19L21 31h38L40 19z" fill="#ffffff"/>
+  <rect x="25" y="34" width="5" height="17" rx="1" fill="#ffffff"/>
+  <rect x="37.5" y="34" width="5" height="17" rx="1" fill="#ffffff"/>
+  <rect x="50" y="34" width="5" height="17" rx="1" fill="#ffffff"/>
+  <rect x="21" y="54" width="38" height="4.5" rx="1" fill="#ffffff"/>
+</svg>

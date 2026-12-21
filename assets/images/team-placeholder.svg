@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 270 270" width="270" height="270" role="img" aria-label="Board member photo to be confirmed">
+  <rect width="270" height="270" fill="#f3f4f7"/>
+  <circle cx="135" cy="108" r="42" fill="#d8dce5"/>
+  <path d="M58 230c0-42.5 34.5-72 77-72s77 29.5 77 72" fill="#d8dce5"/>
+  <rect x="0" y="246" width="270" height="24" fill="#e41e2f" opacity="0.9"/>
+  <text x="135" y="262" text-anchor="middle" font-family="'DM Sans', Arial, sans-serif" font-size="10.5" font-weight="700" fill="#ffffff" letter-spacing="0.8">PHOTO TO BE CONFIRMED</text>
+</svg>
