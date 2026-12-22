@@ -27,7 +27,7 @@
     <link href="assets/css/color.css" rel="stylesheet">
     <link href="assets/css/style.css" rel="stylesheet">
     <link href="assets/css/responsive.css" rel="stylesheet">
-    <link href="assets/css/bank-fixes.css?v=3" rel="stylesheet">
+    <link href="assets/css/bank-fixes.css?v=10" rel="stylesheet">
 
 </head>
 
@@ -149,7 +149,7 @@
                 <div class="auto-container">
                     <div class="top-inner clearfix">
                         <div class="left-column pull-left clearfix">
-                            <div class="weathre-box"><i class="fas fa-shield-alt"></i><a href="about.html#governance">DICGC Insured up to ₹5 Lakh per Depositor</a></div>
+                            <div class="weathre-box"><i class="fas fa-shield-alt"></i><a href="about.html#governance">DICGC Insured up to ₹5 Lakh</a></div>
                             <ul class="links-box clearfix">
                                 <li><a href="index.html#downloads">Downloads</a></li>
                                 <li><a href="service.html#faqs">FAQ’s</a></li>
@@ -375,9 +375,9 @@
                                     <ul class="list clearfix">
                                         <li>NEFT &amp; RTGS (₹2 Lakh+)</li>
                                         <li>Safe Deposit Lockers</li>
-                                        <li>Demand Drafts &amp; Pay Orders</li>
+                                        <li>DD &amp; Pay Orders</li>
                                         <li>Positive Pay System (PPS)</li>
-                                        <li>Mobile Banking Registration</li>
+                                        <li>Mobile Banking</li>
                                     </ul>
                                 </div>
                                 <div class="right-column">
@@ -554,6 +554,249 @@
         <!-- faq-section end -->
 
 
+
+        <!-- loan-schemes-section -->
+        <section id="loan-schemes" class="sec-pad bg-color-3">
+            <div class="auto-container">
+                <div class="sec-title centred">
+                    <h6><i class="flaticon-star"></i><span>Loan Services &amp; Rates*</span><i class="flaticon-star"></i></h6>
+                    <h2>All Loan Schemes</h2>
+                    <div class="title-shape"></div>
+                </div>
+                <div data-loan-filter-scope>
+                    <p class="loan-filter-subtitle">Loan schemes, interest rates, limits and repayment periods.</p>
+                    <div class="loan-filter-bar" role="group" aria-label="Filter loan schemes by category">
+                        <button type="button" class="loan-filter-btn active" data-filter="all" aria-pressed="true">All Loans</button>
+                        <button type="button" class="loan-filter-btn" data-filter="business" aria-pressed="false">Business</button>
+                        <button type="button" class="loan-filter-btn" data-filter="personal" aria-pressed="false">Personal</button>
+                        <button type="button" class="loan-filter-btn" data-filter="housing" aria-pressed="false">Housing</button>
+                        <button type="button" class="loan-filter-btn" data-filter="vehicle" aria-pressed="false">Vehicle</button>
+                        <button type="button" class="loan-filter-btn" data-filter="govt" aria-pressed="false">Government Schemes</button>
+                    </div>
+                    <div class="loan-schemes-table-wrap">
+                        <table class="loan-schemes-table">
+                            <thead>
+                                <tr>
+                                    <th>No.</th>
+                                    <th>Loan type</th>
+                                    <th>Security</th>
+                                    <th>Maximum amount</th>
+                                    <th>Interest rate</th>
+                                    <th>Loan period</th>
+                                    <th>Remarks</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr data-category="personal">
+                                    <td>1</td>
+                                    <td class="loan-name">Jewel Loan</td>
+                                    <td>Secured</td>
+                                    <td>₹30,00,000</td>
+                                    <td class="loan-rate">9%</td>
+                                    <td>6–12 months</td>
+                                    <td class="loan-remarks">—</td>
+                                </tr>
+                                <tr data-category="personal">
+                                    <td>2</td>
+                                    <td class="loan-name">Surety Loan</td>
+                                    <td>Unsecured</td>
+                                    <td>₹50,000</td>
+                                    <td class="loan-rate">12%</td>
+                                    <td>12–36 months</td>
+                                    <td class="loan-remarks">—</td>
+                                </tr>
+                                <tr data-category="housing">
+                                    <td>3</td>
+                                    <td class="loan-name">Housing Finance Loan</td>
+                                    <td>Secured</td>
+                                    <td>₹30,00,000</td>
+                                    <td class="loan-rate">12%</td>
+                                    <td>180 months</td>
+                                    <td class="loan-remarks">—</td>
+                                </tr>
+                                <tr data-category="personal">
+                                    <td>4</td>
+                                    <td class="loan-name">Working Women Loan</td>
+                                    <td>Unsecured</td>
+                                    <td>₹15,00,000</td>
+                                    <td class="loan-rate">12%</td>
+                                    <td>60 months</td>
+                                    <td class="loan-remarks">—</td>
+                                </tr>
+                                <tr data-category="business personal">
+                                    <td>5</td>
+                                    <td class="loan-name">Women Entrepreneur Loan</td>
+                                    <td>Unsecured</td>
+                                    <td>₹25,000</td>
+                                    <td class="loan-rate">11%</td>
+                                    <td>12–24 months</td>
+                                    <td class="loan-remarks">24 months</td>
+                                </tr>
+                                <tr data-category="business">
+                                    <td>6</td>
+                                    <td class="loan-name">Petty Traders Loan</td>
+                                    <td>Unsecured</td>
+                                    <td>₹1,00,000</td>
+                                    <td class="loan-rate">12%</td>
+                                    <td>12–60 months</td>
+                                    <td class="loan-remarks">60 months</td>
+                                </tr>
+                                <tr data-category="personal business">
+                                    <td>7</td>
+                                    <td class="loan-name">Self Help Group Loan</td>
+                                    <td>Unsecured</td>
+                                    <td>₹12,00,000</td>
+                                    <td class="loan-rate">12%</td>
+                                    <td>36 months</td>
+                                    <td class="loan-remarks">—</td>
+                                </tr>
+                                <tr data-category="housing">
+                                    <td>8</td>
+                                    <td class="loan-name">House Mortgage Loan</td>
+                                    <td>Secured</td>
+                                    <td>₹10,00,000</td>
+                                    <td class="loan-rate">12.5%</td>
+                                    <td>120 months</td>
+                                    <td class="loan-remarks">—</td>
+                                </tr>
+                                <tr data-category="personal">
+                                    <td>9</td>
+                                    <td class="loan-name">Differently Abled Persons Loan</td>
+                                    <td>Unsecured</td>
+                                    <td>₹1,00,000</td>
+                                    <td class="loan-rate">6%</td>
+                                    <td>60 months</td>
+                                    <td class="loan-remarks">—</td>
+                                </tr>
+                                <tr data-category="business">
+                                    <td>10</td>
+                                    <td class="loan-name">Professional Loan</td>
+                                    <td>Secured</td>
+                                    <td>₹10,00,000</td>
+                                    <td class="loan-rate">12%</td>
+                                    <td>120 months</td>
+                                    <td class="loan-remarks">—</td>
+                                </tr>
+                                <tr data-category="business">
+                                    <td>11</td>
+                                    <td class="loan-name">Cash Credit Loan</td>
+                                    <td>Secured</td>
+                                    <td>₹10,00,000</td>
+                                    <td class="loan-rate">12%</td>
+                                    <td>120 months</td>
+                                    <td class="loan-remarks">Renewal every 1 year</td>
+                                </tr>
+                                <tr data-category="personal">
+                                    <td>12</td>
+                                    <td class="loan-name">Salary Certificate Loan</td>
+                                    <td>Unsecured</td>
+                                    <td>₹15,00,000</td>
+                                    <td class="loan-rate">12%</td>
+                                    <td>60 months</td>
+                                    <td class="loan-remarks">—</td>
+                                </tr>
+                                <tr data-category="personal">
+                                    <td>13</td>
+                                    <td class="loan-name">Loan Against Deposits</td>
+                                    <td>Secured</td>
+                                    <td>₹10,00,000</td>
+                                    <td class="loan-rate">9%</td>
+                                    <td>Till FD maturity date</td>
+                                    <td class="loan-remarks">Deposit rate (8%) + 1%</td>
+                                </tr>
+                                <tr data-category="personal">
+                                    <td>14</td>
+                                    <td class="loan-name">Education Loan</td>
+                                    <td>Unsecured / Secured</td>
+                                    <td>₹5,00,000</td>
+                                    <td class="loan-rate">12%</td>
+                                    <td>—</td>
+                                    <td class="loan-remarks">Secured above ₹1 Lakh</td>
+                                </tr>
+                                <tr data-category="govt">
+                                    <td>15</td>
+                                    <td class="loan-name">TABCEDCO</td>
+                                    <td>Unsecured</td>
+                                    <td>₹1,00,000</td>
+                                    <td class="loan-rate">6%</td>
+                                    <td>60 months</td>
+                                    <td class="loan-remarks">Tamil Nadu Govt. scheme loan</td>
+                                </tr>
+                                <tr data-category="govt">
+                                    <td>16</td>
+                                    <td class="loan-name">TAMCO</td>
+                                    <td>Unsecured</td>
+                                    <td>₹1,00,000</td>
+                                    <td class="loan-rate">6%</td>
+                                    <td>60 months</td>
+                                    <td class="loan-remarks">—</td>
+                                </tr>
+                                <tr data-category="govt business">
+                                    <td>17</td>
+                                    <td class="loan-name">PMFME</td>
+                                    <td>Unsecured</td>
+                                    <td>₹1,00,000</td>
+                                    <td class="loan-rate">11%</td>
+                                    <td>60 months</td>
+                                    <td class="loan-remarks">Micro Food Processing Enterprises</td>
+                                </tr>
+                                <tr data-category="govt">
+                                    <td>18</td>
+                                    <td class="loan-name">TAHDCO</td>
+                                    <td>Unsecured</td>
+                                    <td>—</td>
+                                    <td class="loan-rate">—</td>
+                                    <td>—</td>
+                                    <td class="loan-remarks">—</td>
+                                </tr>
+                                <tr data-category="housing">
+                                    <td>19</td>
+                                    <td class="loan-name">Plot Purchase Loan</td>
+                                    <td>Secured</td>
+                                    <td>—</td>
+                                    <td class="loan-rate">—</td>
+                                    <td>—</td>
+                                    <td class="loan-remarks">—</td>
+                                </tr>
+                                <tr data-category="personal">
+                                    <td>20</td>
+                                    <td class="loan-name">Siragugal Loan</td>
+                                    <td>Unsecured</td>
+                                    <td>—</td>
+                                    <td class="loan-rate">—</td>
+                                    <td>—</td>
+                                    <td class="loan-remarks">—</td>
+                                </tr>
+                                <tr data-category="housing">
+                                    <td>21</td>
+                                    <td class="loan-name">Vetri Housing Loan Scheme</td>
+                                    <td>Secured</td>
+                                    <td>—</td>
+                                    <td class="loan-rate">—</td>
+                                    <td>—</td>
+                                    <td class="loan-remarks">—</td>
+                                </tr>
+                                <tr data-category="business">
+                                    <td>22</td>
+                                    <td class="loan-name">Non-Farm Sector (NFS) Loans</td>
+                                    <td>—</td>
+                                    <td>—</td>
+                                    <td class="loan-rate">9%</td>
+                                    <td>—</td>
+                                    <td class="loan-remarks">—</td>
+                                </tr>
+                                <tr class="loan-empty-row" style="display:none;">
+                                    <td colspan="7">No loan schemes listed in this category yet. Please contact the branch for current availability.</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+                <p style="font-size:13px;color:#666;margin-top:18px;text-align:center;">*Interest rates, loan limits, and repayment periods are subject to change at the bank’s discretion. Please verify eligibility and required documents with your branch.</p>
+            </div>
+        </section>
+        <!-- loan-schemes-section end -->
+
         <!-- solutions-section -->
         <section class="solutions-section alternat-2">
             <div class="auto-container">
@@ -568,7 +811,7 @@
                             <div class="inner-box">
                                 <div class="icon-box"><i class="fas fa-exchange-alt"></i></div>
                                 <h4>NEFT Transfers</h4>
-                                <p>Half-hourly batches, no min/max limit</p>
+                                <p>Half-hourly batches across India</p>
                             </div>
                         </div>
                         <div class="solution-block-one">
@@ -646,113 +889,161 @@
 
 
         <!-- donation-section -->
-        <section class="donation-section sec-pad">
+        <section id="calculator-hub" class="donation-section bank-hub-section sec-pad" data-bank-hub>
             <div class="auto-container">
                 <div class="sec-title">
-                    <h6><i class="flaticon-star"></i><span>Quick Rate Reference*</span></h6>
-                    <h2>Deposits, Loans &amp; Callback Request</h2>
+                    <h6><i class="flaticon-star"></i><span>Calculators &amp; Support</span></h6>
+                    <h2>Plan Your Deposit, Loan EMI &amp; Request a Callback</h2>
                     <div class="title-shape"></div>
                 </div>
-                <div class="row clearfix">
-                    <div class="col-lg-8 col-md-12 col-sm-12 big-column">
-                        <div class="content_block_9">
-                            <div class="content-box">
-                                <div class="row clearfix">
-                                    <div class="col-lg-6 col-md-6 col-sm-12 image-column">
-                                        <figure class="image-box"><img src="assets/images/resource/donation-1.jpg?v=3" alt="Banking Assistance"></figure>
-                                    </div>
-                                    <div class="col-lg-6 col-md-6 col-sm-12 donation-column">
-                                        <div class="donation-box">
-                                            <div class="tabs-box">
-                                                <div class="tab-btn-box centred">
-                                                    <ul class="tab-btns tab-buttons clearfix">
-                                                        <li class="tab-btn" data-tab="#tab-1">Deposits</li>
-                                                        <li class="tab-btn active-btn" data-tab="#tab-2">Loans</li>
-                                                    </ul>
-                                                </div>
-                                                <div class="tabs-content">
-                                                    <div class="tab" id="tab-1">
-                                                        <div class="donation-form">
-                                                            <div class="form-group">
-                                                                <label>Deposit Product</label>
-                                                                <div class="select-box">
-                                                                    <select class="wide">
-                                                                        <option data-display="FD (1–2 Yrs): 7.50% p.a.*">FD (1–2 Yrs): 7.50% p.a.*</option>
-                                                                        <option value="bulk">Bulk FD (&gt; ₹3L): 8.25% p.a.*</option>
-                                                                        <option value="rd">Recurring Deposit: 7.50% p.a.*</option>
-                                                                        <option value="sb">Savings Account: 2.75% p.a.*</option>
-                                                                    </select>
-                                                                </div>
-                                                            </div>
-                                                            <div class="form-group">
-                                                                <label>Senior Citizen Benefit (Non-Bulk FD)</label>
-                                                                <input type="text" name="sr_note" value="+0.25% p.a. extra interest*" readonly>
-                                                            </div>
-                                                            <div class="form-group btn-box">
-                                                                <a href="departments.html#deposit-rates" class="theme-btn" style="display:block;text-align:center;">Full Deposit Table</a>
-                                                            </div>
-                                                        </div>
-                                                    </div>
-                                                    <div class="tab active-tab" id="tab-2">
-                                                        <div class="donation-form">
-                                                            <div class="form-group">
-                                                                <label>Loan Category</label>
-                                                                <div class="select-box">
-                                                                    <select class="wide">
-                                                                        <option data-display="Jewel Loan: 10.50% p.a.*">Jewel Loan: 10.50% p.a.*</option>
-                                                                        <option value="msme">MSME Jewel: 10.00% p.a.*</option>
-                                                                        <option value="housing">Housing / Education: 10.00% p.a.*</option>
-                                                                        <option value="mortgage">Mortgage Loan: 11.50% p.a.*</option>
-                                                                        <option value="shg">SHG Loan: 12.50% p.a.*</option>
-                                                                        <option value="tabcedco">TABCEDCO: 7.00%–8.00% p.a.*</option>
-                                                                    </select>
-                                                                </div>
-                                                            </div>
-                                                            <div class="form-group">
-                                                                <label>Differently Abled (Govt. Scheme / Bank)</label>
-                                                                <input type="text" name="loan_note" value="4.00% / 8.00% p.a.*" readonly>
-                                                            </div>
-                                                            <div class="form-group btn-box">
-                                                                <a href="departments.html#loan-rates" class="theme-btn" style="display:block;text-align:center;">Full Loan Table</a>
-                                                            </div>
-                                                        </div>
-                                                    </div>
-                                                </div>
+                <div class="row clearfix bank-hub-row">
+                    <div class="col-lg-8 col-md-12 col-sm-12">
+                        <div class="bank-hub-card">
+                            <div class="bank-hub-media">
+                                <img src="assets/images/resource/donation-1.jpg?v=3" alt="Tiruchengode Co-operative Bank Deposit and Loan Support">
+                                <div class="bank-hub-badge">
+                                    <span class="pill"><i class="fas fa-shield-alt"></i>DICGC Insured</span>
+                                    <h4>Deposits Protected up to ₹5 Lakh</h4>
+                                    <p>Mon–Sat: 10:00 AM – 4:00 PM<br />Closed 2nd &amp; 4th Sat, Sun &amp; Holidays</p>
+                                </div>
+                            </div>
+                            <div class="bank-hub-calc">
+                                <div class="bank-calc-tabs" role="tablist" aria-label="Banking calculators">
+                                    <button type="button" class="bank-calc-tab active" data-calc-tab="deposits" role="tab" aria-selected="true"><i class="fas fa-piggy-bank"></i>Deposits</button>
+                                    <button type="button" class="bank-calc-tab" data-calc-tab="loans" role="tab" aria-selected="false"><i class="fas fa-hand-holding-usd"></i>Loans</button>
+                                </div>
+
+                                <!-- Deposits Estimator -->
+                                <div class="bank-calc-pane active" data-calc-pane="deposits" role="tabpanel">
+                                    <div>
+                                        <div class="bank-calc-field">
+                                            <label for="dep-scheme">Deposit Scheme</label>
+                                            <select id="dep-scheme" class="ignore calc-select">
+                                                <option value="fd-1-2" data-rate="7.50" data-type="fd" data-senior="1" data-default-months="12" selected>FD (1 to 2 Years) — 7.50% p.a.*</option>
+                                                <option value="fd-2plus" data-rate="7.25" data-type="fd" data-senior="1" data-default-months="36">FD (Above 2 Years) — 7.25% p.a.*</option>
+                                                <option value="fd-181-364" data-rate="5.00" data-type="fd" data-senior="1" data-default-months="9">FD (181 to 364 Days) — 5.00% p.a.*</option>
+                                                <option value="fd-91-180" data-rate="4.50" data-type="fd" data-senior="1" data-default-months="6">FD (91 to 180 Days) — 4.50% p.a.*</option>
+                                                <option value="fd-30-90" data-rate="4.00" data-type="fd" data-senior="1" data-default-months="3">FD (30 to 90 Days) — 4.00% p.a.*</option>
+                                                <option value="bulk" data-rate="8.25" data-type="bulk" data-senior="0" data-default-months="12">Bulk FD (Above ₹3 Lakh) — 8.25% p.a.*</option>
+                                                <option value="rd" data-rate="7.50" data-type="rd" data-senior="0" data-default-months="24">Recurring Deposit (RD) — 7.50% p.a.*</option>
+                                                <option value="sb" data-rate="2.75" data-type="sb" data-senior="0" data-default-months="12">Savings Account — 2.75% p.a.*</option>
+                                            </select>
+                                        </div>
+                                        <div class="bank-calc-grid">
+                                            <div class="bank-calc-field">
+                                                <label id="dep-amount-label" for="dep-amount">Deposit Amount (₹)</label>
+                                                <input id="dep-amount" class="calc-input" type="number" min="100" step="500" value="100000">
+                                            </div>
+                                            <div class="bank-calc-field">
+                                                <label id="dep-tenure-label" for="dep-tenure">Tenure (Months)</label>
+                                                <input id="dep-tenure" class="calc-input" type="number" min="1" max="120" step="1" value="12">
+                                            </div>
+                                        </div>
+                                        <label id="dep-sr-wrap" class="bank-calc-check" for="dep-senior">
+                                            <input id="dep-senior" type="checkbox">
+                                            <span id="dep-sr-note">Senior Citizen (+0.25% p.a. on retail FD)</span>
+                                        </label>
+                                        <div class="bank-calc-result">
+                                            <div class="bank-calc-result-top">
+                                                <span id="dep-maturity-title">Est. Maturity Value</span>
+                                                <strong id="dep-maturity-out">₹1,07,714</strong>
+                                            </div>
+                                            <div class="bank-calc-result-meta">
+                                                <div>Applied Rate: <strong id="dep-rate-out">7.50% p.a.</strong></div>
+                                                <div>Est. Interest: <strong id="dep-interest-out">₹7,714</strong></div>
                                             </div>
                                         </div>
                                     </div>
+                                    <a href="departments.html#deposit-rates" class="bank-calc-cta">View Full Deposit Rates</a>
+                                </div>
+
+                                <!-- Loans EMI Calculator -->
+                                <div class="bank-calc-pane" data-calc-pane="loans" role="tabpanel">
+                                    <div>
+                                        <div class="bank-calc-field">
+                                            <label for="loan-scheme">Loan Scheme</label>
+                                            <select id="loan-scheme" class="ignore calc-select">
+                                                <option value="jewel" data-rate="9" data-max="3000000" data-default-amt="200000" data-default-months="12" data-period="6–12 mos" selected>Jewel Loan — 9% p.a.*</option>
+                                                <option value="housing" data-rate="12" data-max="3000000" data-default-amt="1000000" data-default-months="180" data-period="180 mos">Housing Finance Loan — 12% p.a.*</option>
+                                                <option value="mortgage" data-rate="12.5" data-max="1000000" data-default-amt="500000" data-default-months="120" data-period="120 mos">House Mortgage Loan — 12.5% p.a.*</option>
+                                                <option value="working-women" data-rate="12" data-max="1500000" data-default-amt="300000" data-default-months="60" data-period="60 mos">Working Women Loan — 12% p.a.*</option>
+                                                <option value="women-ent" data-rate="11" data-max="25000" data-default-amt="25000" data-default-months="24" data-period="12–24 mos">Women Entrepreneur — 11% p.a.*</option>
+                                                <option value="petty" data-rate="12" data-max="100000" data-default-amt="100000" data-default-months="36" data-period="12–60 mos">Petty Traders / Small Business — 12% p.a.*</option>
+                                                <option value="shg" data-rate="12" data-max="1200000" data-default-amt="400000" data-default-months="36" data-period="36 mos">Self Help Group (SHG) — 12% p.a.*</option>
+                                                <option value="education" data-rate="12" data-max="500000" data-default-amt="200000" data-default-months="60" data-period="Secured > ₹1L">Education Loan — 12% p.a.*</option>
+                                                <option value="surety" data-rate="12" data-max="50000" data-default-amt="50000" data-default-months="24" data-period="12–36 mos">Surety Loan — 12% p.a.*</option>
+                                                <option value="prof" data-rate="12" data-max="1000000" data-default-amt="500000" data-default-months="60" data-period="120 mos">Professional / Cash Credit — 12% p.a.*</option>
+                                                <option value="salary" data-rate="12" data-max="1500000" data-default-amt="300000" data-default-months="60" data-period="60 mos">Salary Certificate Loan — 12% p.a.*</option>
+                                                <option value="against-dep" data-rate="9" data-max="1000000" data-default-amt="100000" data-default-months="12" data-period="Till FD maturity">Loan Against Deposits — 9% p.a.*</option>
+                                                <option value="govt6" data-rate="6" data-max="100000" data-default-amt="100000" data-default-months="60" data-period="60 mos">TABCEDCO / TAMCO / Diff. Abled — 6% p.a.*</option>
+                                                <option value="pmfme" data-rate="11" data-max="100000" data-default-amt="100000" data-default-months="60" data-period="60 mos">PMFME Scheme — 11% p.a.*</option>
+                                            </select>
+                                        </div>
+                                        <div class="bank-calc-grid">
+                                            <div class="bank-calc-field">
+                                                <label for="loan-amount">Loan Amount (₹)</label>
+                                                <input id="loan-amount" class="calc-input" type="number" min="1000" step="1000" value="200000">
+                                            </div>
+                                            <div class="bank-calc-field">
+                                                <label for="loan-tenure">Tenure (Months)</label>
+                                                <input id="loan-tenure" class="calc-input" type="number" min="1" max="240" step="1" value="12">
+                                            </div>
+                                        </div>
+                                        <p id="loan-limit-hint" class="bank-calc-hint">Max: ₹30,00,000 • 6–12 mos</p>
+                                        <div class="bank-calc-result">
+                                            <div class="bank-calc-result-top">
+                                                <span>Est. Monthly EMI</span>
+                                                <strong id="loan-emi-out">₹17,490/mo</strong>
+                                            </div>
+                                            <div class="bank-calc-result-meta">
+                                                <div>Interest Rate: <strong id="loan-rate-out">9% p.a.</strong></div>
+                                                <div>Total Interest: <strong id="loan-interest-out">₹9,884</strong></div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <a href="#loan-schemes" class="bank-calc-cta">View All 22 Loan Schemes</a>
                                 </div>
                             </div>
                         </div>
                     </div>
-                    <div class="col-lg-4 col-md-12 col-sm-12 small-column">
-                        <div class="content_block_10">
-                            <div class="content-box">
-                                <div class="text">
-                                    <h3>Request a Callback</h3>
-                                    <p>Enquire about accounts, loans, lockers, or forms.</p>
-                                </div>
-                                <form action="contact.html" method="get" class="join-form">
+
+                    <div class="col-lg-4 col-md-12 col-sm-12">
+                        <div class="bank-callback-card">
+                            <div>
+                                <h3>Request a Callback</h3>
+                                <p class="sub">Share your enquiry and our branch team will assist you during banking hours.</p>
+                                <form action="contact.html" method="get">
                                     <div class="form-group">
-                                        <label>Your Name</label>
-                                        <input type="text" name="name" placeholder="Your Name" required="">
-                                    </div>
-                                    <div class="form-group">
-                                        <label>Email Address</label>
-                                        <input type="email" name="email" placeholder="Your Email" required="">
+                                        <label for="cb-name">Full Name</label>
+                                        <input id="cb-name" type="text" name="name" placeholder="Enter your name" required>
                                     </div>
                                     <div class="form-group">
-                                        <label>Enquiry Topic</label>
-                                        <input type="text" name="subject" placeholder="e.g., Jewel Loan, FD, Locker" required="">
+                                        <label for="cb-phone">Mobile Number</label>
+                                        <input id="cb-phone" type="tel" name="phone" placeholder="10-digit mobile number" required>
                                     </div>
-                                    <div class="form-group message-btn">
-                                        <button type="submit" class="theme-btn">Proceed</button>
+                                    <div class="form-group">
+                                        <label for="cb-email">Email Address</label>
+                                        <input id="cb-email" type="email" name="email" placeholder="Enter your email address">
                                     </div>
+                                    <div class="form-group">
+                                        <label for="cb-topic">Enquiry Topic</label>
+                                        <select id="cb-topic" name="subject" class="ignore">
+                                            <option value="Fixed / Recurring Deposit">Fixed / Recurring Deposit</option>
+                                            <option value="Jewel Loan">Jewel Loan (9% p.a.)</option>
+                                            <option value="Housing / Mortgage Loan">Housing / Mortgage Loan</option>
+                                            <option value="Women / SHG / Govt Schemes">Women / SHG / Govt Schemes</option>
+                                            <option value="Safe Deposit Locker / NEFT">Safe Deposit Locker / NEFT</option>
+                                            <option value="Savings / Current Account">Savings / Current Account</option>
+                                        </select>
+                                    </div>
+                                    <div class="bank-callback-safe"><i class="fas fa-lock"></i>Never share OTP, PIN, or passwords.</div>
+                                    <button type="submit" class="bank-calc-cta">Request Callback</button>
                                 </form>
                             </div>
                         </div>
                     </div>
                 </div>
+                <p style="font-size:12.5px;color:#666;text-align:center;margin-top:18px;">*Calculated values are indicative estimates using standard quarterly compounding (FD/RD) and reducing-balance EMI formulas. Final rates, eligibility, and terms are subject to bank confirmation.</p>
             </div>
         </section>
         <!-- donation-section end -->
@@ -900,6 +1191,8 @@
     <script src="assets/js/bxslider.js"></script>
 
     <!-- main-js -->
+    <script src="assets/js/loan-filter.js?v=5"></script>
+    <script src="assets/js/bank-calc.js?v=6"></script>
     <script src="assets/js/script.js"></script>
 
 </body><!-- End of .page_wrapper -->
