@@ -4,6 +4,13 @@
 <head>
     <meta charset="utf-8">
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <!-- Security policy. These two are the only security headers a static
+         page can set for itself. HSTS, X-Frame-Options, X-Content-Type-Options,
+         Permissions-Policy, COOP and CSP frame-ancestors MUST be sent as real
+         HTTP response headers - see .htaccess / _headers / SECURITY.md. -->
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; base-uri 'self'; object-src 'none'; form-action 'self'; script-src 'self'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com data:; img-src 'self' data:; connect-src 'self'; frame-src 'none'; upgrade-insecure-requests">
+    <meta name="referrer" content="strict-origin-when-cross-origin">
+
     <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=0">
 
     <title>Contact Us | Tiruchengode Co-operative Bank</title>
@@ -104,7 +111,7 @@
                                 </div>
                                 <div class="content-box">
                                     <h4>Banking Enquiry</h4>
-                                    <form action="contact.html" method="get" class="booking-form">
+                                    <form action="contact.html" method="post" class="booking-form">
                                         <div class="form-group">
                                             <input type="text" name="name" placeholder="Full Name" required="">
                                         </div>
@@ -447,10 +454,10 @@
                                             <p>If no satisfactory response is received within 30 days, approach the Reserve Bank–Integrated Ombudsman Scheme.</p>
                                         </li>
                                         <li>
-                                            <p>Official Portal: <a href="https://cms.rbi.org.in" target="_blank" rel="noopener">cms.rbi.org.in</a></p>
+                                            <p>Official Portal: <a href="https://cms.rbi.org.in" target="_blank" rel="noopener noreferrer">cms.rbi.org.in</a></p>
                                         </li>
                                     </ul>
-                                    <div class="link"><a href="https://cms.rbi.org.in" target="_blank" rel="noopener">Visit RBI CMS<i class="flaticon-right-arrow"></i></a></div>
+                                    <div class="link"><a href="https://cms.rbi.org.in" target="_blank" rel="noopener noreferrer">Visit RBI CMS<i class="flaticon-right-arrow"></i></a></div>
                                 </div>
                             </div>
                         </div>
@@ -471,7 +478,7 @@
                         <div class="title-shape"></div>
                         <p>Use this form for general enquiries, feedback, or complaints. Never submit passwords, OTP, CVV, or account PINs. Backend submission endpoint: [TO BE CONFIRMED].</p>
                     </div>
-                    <form method="get" action="contact.html" id="contact-form" class="default-form">
+                    <form method="post" action="contact.html" id="contact-form" class="default-form">
                         <div class="row clearfix">
                             <div class="col-lg-6 col-md-6 col-sm-12 big-column">
                                 <div class="form-group">

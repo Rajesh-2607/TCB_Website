@@ -4,6 +4,13 @@
 <head>
     <meta charset="utf-8">
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <!-- Security policy. These two are the only security headers a static
+         page can set for itself. HSTS, X-Frame-Options, X-Content-Type-Options,
+         Permissions-Policy, COOP and CSP frame-ancestors MUST be sent as real
+         HTTP response headers - see .htaccess / _headers / SECURITY.md. -->
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; base-uri 'self'; object-src 'none'; form-action 'self'; script-src 'self'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com data:; img-src 'self' data:; connect-src 'self'; frame-src 'none'; upgrade-insecure-requests">
+    <meta name="referrer" content="strict-origin-when-cross-origin">
+
     <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=0">
 
     <title>Tiruchengode Co-operative Bank | Savings, Deposits, Loans &amp; Banking Services</title>
@@ -110,7 +117,7 @@
                                 </div>
                                 <div class="content-box">
                                     <h4>Banking Enquiry</h4>
-                                    <form action="contact.html" method="get" class="booking-form">
+                                    <form action="contact.html" method="post" class="booking-form">
                                         <div class="form-group">
                                             <input type="text" name="name" placeholder="Full Name" required="">
                                         </div>
@@ -1436,7 +1443,7 @@
                     </div>
                 </div>
                 <div class="form-block">
-                    <form action="contact.html" method="get" class="contact-form">
+                    <form action="contact.html" method="post" class="contact-form">
                         <div class="row clearfix">
                             <div class="col-lg-4 col-md-6 col-sm-12 form-group">
                                 <input type="text" name="name" placeholder="Your Name*" required="">
@@ -1496,7 +1503,7 @@
                                         <div class="twitter-box">
                                             <div class="icon-box"><i class="fas fa-headset"></i></div>
                                             <h5><i class="far fa-envelope"></i>RBI Ombudsman</h5>
-                                            <p>Unresolved complaints after 30 days may be escalated at <a href="https://cms.rbi.org.in" target="_blank" rel="noopener">cms.rbi.org.in</a>.</p>
+                                            <p>Unresolved complaints after 30 days may be escalated at <a href="https://cms.rbi.org.in" target="_blank" rel="noopener noreferrer">cms.rbi.org.in</a>.</p>
                                         </div>
                                     </div>
                                 </div>
@@ -1557,7 +1564,7 @@
                                     </div>
                                     <div class="subscribe-inner">
                                         <p>Enquire for Official Bank Updates &amp; Forms</p>
-                                        <form action="contact.html" method="get" class="subscribe-form">
+                                        <form action="contact.html" method="post" class="subscribe-form">
                                             <div class="form-group">
                                                 <input type="email" name="email" placeholder="Email Address ..."
                                                     required="">

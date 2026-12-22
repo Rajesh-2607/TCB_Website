@@ -1,0 +1,41 @@
+# Security policy for the Tiruchengode Co-operative Bank website
+# Format: RFC 9116 (https://www.rfc-editor.org/rfc/rfc9116)
+#
+# ACTION REQUIRED BEFORE PUBLICATION:
+#   The Contact field below is a placeholder. RFC 9116 requires at least one
+#   working Contact value. Replace it with a monitored mailbox (for example
+#   security@<bank-domain>) before this file is served, and update Expires.
+#   A security.txt that points nowhere is worse than none at all: it invites
+#   reports that are never received.
+
+Contact: mailto:security@example.invalid
+# Contact: tel:+91-XXXX-XXXXXX
+
+Expires: 2027-12-23T00:00:00.000Z
+
+Preferred-Languages: en, ta
+
+# Canonical URL this file is served from. Update the host before publishing.
+# Canonical: https://<bank-domain>/.well-known/security.txt
+
+# Policy page describing scope and expectations, if one is published.
+# Policy: https://<bank-domain>/security-policy.html
+
+# ---------------------------------------------------------------------------
+# Reporting guidance
+# ---------------------------------------------------------------------------
+# If you believe you have found a security vulnerability affecting this site,
+# please report it to the Contact address above. Please include:
+#   - the URL or component affected
+#   - the steps needed to reproduce the issue
+#   - what an attacker could achieve
+#
+# Please do NOT:
+#   - access, modify or delete data belonging to other customers
+#   - run denial-of-service or load tests against the site
+#   - use automated scanners that generate high request volumes
+#   - disclose the issue publicly before it has been addressed
+#
+# Customer fraud and phishing are not handled through this address. To report
+# a financial cyber fraud in India, call the helpline 1930 or use
+# https://cybercrime.gov.in/

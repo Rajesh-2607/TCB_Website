@@ -1,0 +1,97 @@
+# ============================================================================
+#  Apache configuration - Tiruchengode Co-operative Bank
+#  Security headers, directory-listing suppression and transport hardening.
+#
+#  Requires mod_headers and mod_rewrite to be enabled.
+#  If the site is NOT served by Apache, this file does nothing - use the
+#  equivalent in _headers (Netlify / Cloudflare Pages), vercel.json,
+#  nginx-security-headers.conf or web.config instead. See SECURITY.md.
+# ============================================================================
+
+# ---------------------------------------------------------------------------
+# 1. Directory listing
+# ---------------------------------------------------------------------------
+# Stops Apache auto-generating an index for /assets/, /assets/js/, etc.
+Options -Indexes
+
+# Block direct access to version control and dotfiles
+RedirectMatch 404 /\.git(/|$)
+<FilesMatch "^\.">
+    Require all denied
+</FilesMatch>
+# .well-known must stay reachable (security.txt, ACME challenges)
+<FilesMatch "^security\.txt$">
+    Require all granted
+</FilesMatch>
+
+# ---------------------------------------------------------------------------
+# 2. Force HTTPS (HSTS is only honoured over a secure connection)
+# ---------------------------------------------------------------------------
+<IfModule mod_rewrite.c>
+    RewriteEngine On
+    RewriteCond %{HTTPS} !=on
+    RewriteCond %{HTTP:X-Forwarded-Proto} !https
+    RewriteRule ^ https://%{HTTP_HOST}%{REQUEST_URI} [R=301,L]
+</IfModule>
+
+# ---------------------------------------------------------------------------
+# 3. Security headers
+# ---------------------------------------------------------------------------
+<IfModule mod_headers.c>
+
+    # --- HSTS --------------------------------------------------------------
+    # Two years, subdomains included, preload-eligible.
+    # WARNING: do not add "preload" to the live site until EVERY subdomain
+    # serves valid HTTPS. Preloading is very hard to undo. See SECURITY.md.
+    Header always set Strict-Transport-Security "max-age=63072000; includeSubDomains; preload" "expr=%{HTTPS} == 'on'"
+
+    # --- MIME sniffing -----------------------------------------------------
+    Header always set X-Content-Type-Options "nosniff"
+
+    # --- Clickjacking ------------------------------------------------------
+    # X-Frame-Options for older browsers; CSP frame-ancestors below is the
+    # modern equivalent and takes precedence where both are understood.
+    Header always set X-Frame-Options "DENY"
+
+    # --- Referrer ----------------------------------------------------------
+    Header always set Referrer-Policy "strict-origin-when-cross-origin"
+
+    # --- Permissions-Policy ------------------------------------------------
+    # The site needs none of these capabilities, so all are denied.
+    Header always set Permissions-Policy "accelerometer=(), ambient-light-sensor=(), autoplay=(), battery=(), camera=(), display-capture=(), document-domain=(), encrypted-media=(), fullscreen=(self), geolocation=(), gyroscope=(), magnetometer=(), microphone=(), midi=(), payment=(), picture-in-picture=(), publickey-credentials-get=(), screen-wake-lock=(), usb=(), xr-spatial-tracking=()"
+
+    # --- Cross-origin isolation -------------------------------------------
+    Header always set Cross-Origin-Opener-Policy "same-origin"
+    Header always set Cross-Origin-Resource-Policy "same-origin"
+
+    # COEP is intentionally NOT enabled. It would block the Google Fonts
+    # stylesheet and font files, which do not send Cross-Origin-Resource-Policy.
+    # To enable it, first self-host the fonts (see SECURITY.md), then uncomment:
+    # Header always set Cross-Origin-Embedder-Policy "require-corp"
+
+    # --- Content-Security-Policy -------------------------------------------
+    # script-src is 'self' only: the site has no inline <script> blocks.
+    # style-src needs 'unsafe-inline' because the pages use style="" attributes.
+    Header always set Content-Security-Policy "default-src 'self'; base-uri 'self'; object-src 'none'; frame-ancestors 'none'; form-action 'self'; script-src 'self'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com data:; img-src 'self' data:; connect-src 'self'; manifest-src 'self'; media-src 'self'; worker-src 'self'; frame-src 'none'; upgrade-insecure-requests"
+
+    # --- Remove server fingerprinting --------------------------------------
+    Header always unset X-Powered-By
+    Header always unset Server
+
+</IfModule>
+
+# ---------------------------------------------------------------------------
+# 4. Correct MIME types (nosniff makes these mandatory)
+# ---------------------------------------------------------------------------
+<IfModule mod_mime.c>
+    AddType text/css                  .css
+    AddType text/javascript           .js
+    AddType image/svg+xml             .svg
+    AddType application/font-woff2    .woff2
+    AddType text/plain                .txt
+</IfModule>
+
+# security.txt must be served as plain text
+<Files "security.txt">
+    ForceType text/plain
+</Files>
