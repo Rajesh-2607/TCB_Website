@@ -61,27 +61,21 @@
       var opt = schemeEl.options[schemeEl.selectedIndex];
       var baseRate = parseFloat(opt.getAttribute("data-rate")) || 0;
       var type = opt.getAttribute("data-type");
-      var srAllowed = opt.getAttribute("data-senior") === "1";
-
-      if (srAllowed) {
-        srEl.disabled = false;
-        srWrapEl.classList.remove("disabled");
-        srNoteEl.textContent = "Senior Citizen (+0.25% p.a. on retail FD)";
-      } else {
+      
+      // No senior-citizen differential is published, so the control is absent
+      // from the markup. Guard against it so the calculator still runs.
+      if (srEl) {
         srEl.checked = false;
         srEl.disabled = true;
-        srWrapEl.classList.add("disabled");
-        srNoteEl.textContent =
-          type === "bulk"
-            ? "Senior citizen bonus not applicable on bulk deposits"
-            : "Senior citizen bonus applies to retail Fixed Deposits";
+        if (srWrapEl) srWrapEl.classList.add("disabled");
+        if (srNoteEl) srNoteEl.textContent = "";
       }
 
       amountLabelEl.textContent =
         type === "rd" ? "Monthly Instalment (₹)" : "Deposit Amount (₹)";
       tenureLabelEl.textContent = "Tenure (Months)";
 
-      var rate = baseRate + (srAllowed && srEl.checked ? 0.25 : 0);
+      var rate = baseRate;
       var principal = Math.max(0, parseFloat(amountEl.value) || 0);
       var months = Math.max(1, parseInt(tenureEl.value, 10) || 12);
       var years = months / 12;
@@ -121,7 +115,7 @@
     schemeEl.addEventListener("change", updateDefaultsForScheme);
     amountEl.addEventListener("input", calculate);
     tenureEl.addEventListener("input", calculate);
-    srEl.addEventListener("change", calculate);
+    if (srEl) srEl.addEventListener("change", calculate);
     calculate();
   }
 

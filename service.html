@@ -412,7 +412,7 @@
                     <div class="service-block-two">
                         <div class="inner-box">
                             <div class="text">
-                                <h6>2.75% p.a.*</h6>
+                                <h6>4.00% p.a.*</h6>
                                 <h4><a href="departments.html#savings">Savings Accounts</a></h4>
                                 <div class="icon-box"><i class="fas fa-piggy-bank"></i></div>
                             </div>
@@ -434,7 +434,7 @@
                     <div class="service-block-two">
                         <div class="inner-box">
                             <div class="text">
-                                <h6>Up to 7.50% / 8.25%*</h6>
+                                <h6>Up to 8.00%*</h6>
                                 <h4><a href="departments.html#fd">Fixed Deposits</a></h4>
                                 <div class="icon-box"><i class="fas fa-landmark"></i></div>
                             </div>
@@ -445,7 +445,7 @@
                     <div class="service-block-two">
                         <div class="inner-box">
                             <div class="text">
-                                <h6>7.50% p.a.*</h6>
+                                <h6>Up to 8.00% p.a.*</h6>
                                 <h4><a href="departments.html#rd">Recurring Deposits</a></h4>
                                 <div class="icon-box"><i class="fas fa-calendar-check"></i></div>
                             </div>
@@ -527,11 +527,11 @@
                             <li class="accordion block">
                                 <div class="acc-btn">
                                     <div class="icon-outer"></div>
-                                    <h5><span>05. </span>Are deposits insured? What is the Senior Citizen FD benefit?</h5>
+                                    <h5><span>05. </span>Are deposits insured? What interest do deposits earn?</h5>
                                 </div>
                                 <div class="acc-content">
                                     <div class="text">
-                                        <p>Yes, deposits are insured up to <strong>₹5 Lakh per depositor</strong> through the Deposit Insurance and Credit Guarantee Corporation (DICGC) under applicable rules. Senior citizens receive an <strong>extra 0.25% p.a.</strong> on non-bulk retail Fixed Deposits.*</p>
+                                        <p>Yes, deposits are insured up to <strong>₹5 Lakh per depositor</strong> through the Deposit Insurance and Credit Guarantee Corporation (DICGC) under applicable rules. Fixed and Recurring Deposits earn up to <strong>8.00% p.a.</strong>*</p>
                                     </div>
                                 </div>
                             </li>
@@ -591,7 +591,7 @@
                                     <td>1</td>
                                     <td class="loan-name">Jewel Loan</td>
                                     <td>Secured</td>
-                                    <td>₹30,00,000</td>
+                                    <td>₹40,00,000</td>
                                     <td class="loan-rate">9%</td>
                                     <td>6–12 months</td>
                                     <td class="loan-remarks">—</td>
@@ -919,14 +919,9 @@
                                         <div class="bank-calc-field">
                                             <label for="dep-scheme">Deposit Scheme</label>
                                             <select id="dep-scheme" class="ignore calc-select">
-                                                <option value="fd-1-2" data-rate="7.50" data-type="fd" data-senior="1" data-default-months="12" selected>FD (1 to 2 Years) — 7.50% p.a.*</option>
-                                                <option value="fd-2plus" data-rate="7.25" data-type="fd" data-senior="1" data-default-months="36">FD (Above 2 Years) — 7.25% p.a.*</option>
-                                                <option value="fd-181-364" data-rate="5.00" data-type="fd" data-senior="1" data-default-months="9">FD (181 to 364 Days) — 5.00% p.a.*</option>
-                                                <option value="fd-91-180" data-rate="4.50" data-type="fd" data-senior="1" data-default-months="6">FD (91 to 180 Days) — 4.50% p.a.*</option>
-                                                <option value="fd-30-90" data-rate="4.00" data-type="fd" data-senior="1" data-default-months="3">FD (30 to 90 Days) — 4.00% p.a.*</option>
-                                                <option value="bulk" data-rate="8.25" data-type="bulk" data-senior="0" data-default-months="12">Bulk FD (Above ₹3 Lakh) — 8.25% p.a.*</option>
-                                                <option value="rd" data-rate="7.50" data-type="rd" data-senior="0" data-default-months="24">Recurring Deposit (RD) — 7.50% p.a.*</option>
-                                                <option value="sb" data-rate="2.75" data-type="sb" data-senior="0" data-default-months="12">Savings Account — 2.75% p.a.*</option>
+                                                <option value="fd" data-rate="8.00" data-type="fd" data-senior="0" data-default-months="12" selected>Fixed Deposit — up to 8.00% p.a.*</option>
+                                                <option value="rd" data-rate="8.00" data-type="rd" data-senior="0" data-default-months="24">Recurring Deposit (RD) — up to 8.00% p.a.*</option>
+                                                <option value="sb" data-rate="4.00" data-type="sb" data-senior="0" data-default-months="12">Savings Account — 4.00% p.a.*</option>
                                             </select>
                                         </div>
                                         <div class="bank-calc-grid">
@@ -939,17 +934,13 @@
                                                 <input id="dep-tenure" class="calc-input" type="number" min="1" max="120" step="1" value="12">
                                             </div>
                                         </div>
-                                        <label id="dep-sr-wrap" class="bank-calc-check" for="dep-senior">
-                                            <input id="dep-senior" type="checkbox">
-                                            <span id="dep-sr-note">Senior Citizen (+0.25% p.a. on retail FD)</span>
-                                        </label>
                                         <div class="bank-calc-result">
                                             <div class="bank-calc-result-top">
                                                 <span id="dep-maturity-title">Est. Maturity Value</span>
                                                 <strong id="dep-maturity-out">₹1,07,714</strong>
                                             </div>
                                             <div class="bank-calc-result-meta">
-                                                <div>Applied Rate: <strong id="dep-rate-out">7.50% p.a.</strong></div>
+                                                <div>Applied Rate: <strong id="dep-rate-out">8.00% p.a.</strong></div>
                                                 <div>Est. Interest: <strong id="dep-interest-out">₹7,714</strong></div>
                                             </div>
                                         </div>
@@ -963,7 +954,7 @@
                                         <div class="bank-calc-field">
                                             <label for="loan-scheme">Loan Scheme</label>
                                             <select id="loan-scheme" class="ignore calc-select">
-                                                <option value="jewel" data-rate="9" data-max="3000000" data-default-amt="200000" data-default-months="12" data-period="6–12 mos" selected>Jewel Loan — 9% p.a.*</option>
+                                                <option value="jewel" data-rate="9" data-max="4000000" data-default-amt="200000" data-default-months="12" data-period="6–12 mos" selected>Jewel Loan — 9% p.a.*</option>
                                                 <option value="housing" data-rate="12" data-max="3000000" data-default-amt="1000000" data-default-months="180" data-period="180 mos">Housing Finance Loan — 12% p.a.*</option>
                                                 <option value="mortgage" data-rate="12.5" data-max="1000000" data-default-amt="500000" data-default-months="120" data-period="120 mos">House Mortgage Loan — 12.5% p.a.*</option>
                                                 <option value="working-women" data-rate="12" data-max="1500000" data-default-amt="300000" data-default-months="60" data-period="60 mos">Working Women Loan — 12% p.a.*</option>
@@ -989,7 +980,7 @@
                                                 <input id="loan-tenure" class="calc-input" type="number" min="1" max="240" step="1" value="12">
                                             </div>
                                         </div>
-                                        <p id="loan-limit-hint" class="bank-calc-hint">Max: ₹30,00,000 • 6–12 mos</p>
+                                        <p id="loan-limit-hint" class="bank-calc-hint">Max: ₹40,00,000 • 6–12 mos</p>
                                         <div class="bank-calc-result">
                                             <div class="bank-calc-result-top">
                                                 <span>Est. Monthly EMI</span>
@@ -1085,10 +1076,10 @@
                                 </div>
                                 <div class="widget-content">
                                     <ul class="links-list clearfix">
-                                        <li><a href="departments.html#savings">Savings Accounts (2.75%*)</a></li>
+                                        <li><a href="departments.html#savings">Savings Accounts (4.00%*)</a></li>
                                         <li><a href="departments.html#current">Current Accounts</a></li>
                                         <li><a href="departments.html#deposit-rates">Deposit Interest Rates</a></li>
-                                        <li><a href="departments.html#rd">Recurring Deposits (7.50%*)</a></li>
+                                        <li><a href="departments.html#rd">Recurring Deposits (up to 8.00%*)</a></li>
                                         <li><a href="departments.html#loan-rates">Loan Interest Rates</a></li>
                                         <li><a href="departments.html#loans">TABCEDCO &amp; TAMCO Loans</a></li>
                                     </ul>
