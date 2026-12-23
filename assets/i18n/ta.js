@@ -636,7 +636,26 @@ window.TCB_TA = {
     "Enter your name": "உங்கள் பெயரை உள்ளிடவும்",
     "Enter your email address": "உங்கள் மின்னஞ்சல் முகவரியை உள்ளிடவும்",
     "10-digit mobile number": "10 இலக்க கைபேசி எண்",
-    "Email Address ...": "மின்னஞ்சல் முகவரி ..."
+    "Email Address ...": "மின்னஞ்சல் முகவரி ...",
+
+    /* ---- head office address and email, supplied by the bank ----
+       The street, town and district names are transliterated; the door
+       number, PIN code and email address are left as they are. */
+    "8-3-43/1, Nanthavanam Street, Jalakantapuram, Mettur Tk, Salem Dt-636501": "8-3-43/1, நந்தவனம் தெரு, ஜலகண்டபுரம், மேட்டூர் வட்டம், சேலம் மாவட்டம்-636501",
+    "Head Office: 8-3-43/1, Nanthavanam Street, Jalakantapuram, Mettur Tk, Salem Dt-636501": "தலைமை அலுவலகம்: 8-3-43/1, நந்தவனம் தெரு, ஜலகண்டபுரம், மேட்டூர் வட்டம், சேலம் மாவட்டம்-636501",
+    "The Thiruvalluvar Town Co-operative Bank Ltd., S.M.2": "திருவள்ளுவர் டவுன் கூட்டுறவு வங்கி லிமிடெட், S.M.2",
+    "Email: gm@thiruvalluvartcb.bank.in": "மின்னஞ்சல்: gm@thiruvalluvartcb.bank.in",
+
+    /* ---- labels that sit beside a link or a placeholder ----
+       "Email:" is keyed on its own because the paragraph that carries it
+       also holds a mailto link, so the whole-element pass skips it as a
+       non-leaf and only the bare text node is left to translate. The
+       [TO BE CONFIRMED] lines are keyed so they do not sit in English
+       next to translated text while the bank still owes us the values. */
+    "Email:": "மின்னஞ்சல்:",
+    "Phone: [TO BE CONFIRMED]": "தொலைபேசி: [TO BE CONFIRMED]",
+    "Helpline: [TO BE CONFIRMED]": "உதவி எண்: [TO BE CONFIRMED]",
+    "Official Grievance Email: [TO BE CONFIRMED]": "அலுவல் குறைதீர் மின்னஞ்சல்: [TO BE CONFIRMED]"
 };
 
 /* ---------------------------------------------------------------------------
