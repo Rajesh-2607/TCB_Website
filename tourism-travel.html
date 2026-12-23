@@ -4,6 +4,13 @@
 <head>
     <meta charset="utf-8">
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <!-- Security policy. These two are the only security headers a static
+         page can set for itself. HSTS, X-Frame-Options, X-Content-Type-Options,
+         Permissions-Policy, COOP and CSP frame-ancestors MUST be sent as real
+         HTTP response headers - see .htaccess / _headers / SECURITY.md. -->
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; base-uri 'self'; object-src 'none'; form-action 'self'; script-src 'self'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com data:; img-src 'self' data:; connect-src 'self'; frame-src 'none'; upgrade-insecure-requests">
+    <meta name="referrer" content="strict-origin-when-cross-origin">
+
     <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=0">
 
     <title>NEFT, RTGS, Lockers & Digital Banking | Tiruchengode Co-operative Bank</title>
@@ -14,6 +21,8 @@
 
     <!-- Google Fonts -->
     <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,wght@0,400;0,500;0,700;1,400;1,500;1,700&display=swap" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Tamil:wght@400;600;700&display=swap" rel="stylesheet">
     <link href="https://fonts.googleapis.com/css2?family=Merriweather+Sans:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;1,300;1,400;1,500;1,600;1,700;1,800&display=swap" rel="stylesheet">
 
     <!-- Stylesheets -->
@@ -27,7 +36,7 @@
     <link href="assets/css/color.css" rel="stylesheet">
     <link href="assets/css/style.css" rel="stylesheet">
     <link href="assets/css/responsive.css" rel="stylesheet">
-    <link href="assets/css/bank-fixes.css?v=10" rel="stylesheet">
+    <link href="assets/css/bank-fixes.css?v=11" rel="stylesheet">
 
 </head>
 
@@ -104,7 +113,7 @@
                                 </div>
                                 <div class="content-box">
                                     <h4>Banking Enquiry</h4>
-                                    <form action="contact.html" method="get" class="booking-form">
+                                    <form action="contact.html" method="post" class="booking-form">
                                         <div class="form-group">
                                             <input type="text" name="name" placeholder="Full Name" required="">
                                         </div>
@@ -122,10 +131,10 @@
                                 <div class="contact-info">
                                     <h4>Contact Info</h4>
                                     <ul>
-                                        <li>Tiruchengode, Tamil Nadu — [TO BE CONFIRMED]</li>
+                                        <li>Head Office: 8-3-43/1, Nanthavanam Street, Jalakantapuram, Mettur Tk, Salem Dt-636501</li>
                                         <li>Hours: Mon–Sat, 10:00 AM – 4:00 PM (Closed 2nd &amp; 4th Sat, Sun &amp; Holidays)</li>
                                         <li>Phone: [TO BE CONFIRMED]</li>
-                                        <li>Email: [TO BE CONFIRMED]</li>
+                                        <li>Email: gm@thiruvalluvartcb.bank.in</li>
                                     </ul>
                                 </div>
                                 <ul class="social-box">
@@ -221,10 +230,10 @@
                             </nav>
                             <div class="menu-right-content clearfix">
                                 <div class="language-box">
-                                    <span class="text"><i class="flaticon-world"></i>Eng</span>
+                                    <span class="text"><i class="flaticon-world"></i><span class="lang-current">Eng</span></span>
                                     <ul class="language-list clearfix">
-                                        <li><a href="index.html">Eng</a></li>
-                                        <li><a href="contact.html">Tamil [TBC]</a></li>
+                                        <li><a href="#" data-lang-option="en">English</a></li>
+                                        <li><a href="#" data-lang-option="ta" lang="ta">தமிழ்</a></li>
                                     </ul>
                                 </div>
                                 <ul class="other-option clearfix">
@@ -254,10 +263,10 @@
                             </nav>
                             <div class="menu-right-content clearfix">
                                 <div class="language-box">
-                                    <span class="text"><i class="flaticon-world"></i>Eng</span>
+                                    <span class="text"><i class="flaticon-world"></i><span class="lang-current">Eng</span></span>
                                     <ul class="language-list clearfix">
-                                        <li><a href="index.html">Eng</a></li>
-                                        <li><a href="contact.html">Tamil [TBC]</a></li>
+                                        <li><a href="#" data-lang-option="en">English</a></li>
+                                        <li><a href="#" data-lang-option="ta" lang="ta">தமிழ்</a></li>
                                     </ul>
                                 </div>
                                 <ul class="other-option clearfix">
@@ -287,10 +296,10 @@
                 <div class="contact-info">
                     <h4>Contact Info</h4>
                     <ul>
-                        <li>Tiruchengode, Tamil Nadu — [TO BE CONFIRMED]</li>
+                        <li>Head Office: 8-3-43/1, Nanthavanam Street, Jalakantapuram, Mettur Tk, Salem Dt-636501</li>
                         <li>Mon–Sat: 10:00 AM – 4:00 PM (Closed 2nd &amp; 4th Sat)</li>
                         <li>Phone: [TO BE CONFIRMED]</li>
-                        <li>Email: [TO BE CONFIRMED]</li>
+                        <li>Email: gm@thiruvalluvartcb.bank.in</li>
                     </ul>
                 </div>
                 <div class="social-links">
@@ -447,7 +456,7 @@
                                         <ul class="category-list clearfix">
                                             <li>
                                                 <div class="icon-box"><i class="fas fa-piggy-bank"></i></div>
-                                                <h5><a href="departments.html#savings">Savings Accounts (2.75%*)</a></h5>
+                                                <h5><a href="departments.html#savings">Savings Accounts (4.00%*)</a></h5>
                                             </li>
                                             <li>
                                                 <div class="icon-box"><i class="fas fa-briefcase"></i></div>
@@ -493,7 +502,7 @@
                                     <li>
                                         <div class="icon-box"><i class="flaticon-mail-inbox-app"></i></div>
                                         <h5>RBI Ombudsman</h5>
-                                        <p><a href="https://cms.rbi.org.in" target="_blank" rel="noopener">cms.rbi.org.in</a></p>
+                                        <p><a href="https://cms.rbi.org.in" target="_blank" rel="noopener noreferrer">cms.rbi.org.in</a></p>
                                     </li>
                                 </ul>
                             </div>
@@ -541,10 +550,10 @@
                                 </div>
                                 <div class="widget-content">
                                     <ul class="links-list clearfix">
-                                        <li><a href="departments.html#savings">Savings Accounts (2.75%*)</a></li>
+                                        <li><a href="departments.html#savings">Savings Accounts (4.00%*)</a></li>
                                         <li><a href="departments.html#current">Current Accounts</a></li>
                                         <li><a href="departments.html#deposit-rates">Deposit Interest Rates</a></li>
-                                        <li><a href="departments.html#rd">Recurring Deposits (7.50%*)</a></li>
+                                        <li><a href="departments.html#rd">Recurring Deposits (up to 8.00%*)</a></li>
                                         <li><a href="departments.html#loan-rates">Loan Interest Rates</a></li>
                                         <li><a href="departments.html#loans">TABCEDCO &amp; TAMCO Loans</a></li>
                                     </ul>
@@ -577,7 +586,7 @@
                                     <ul class="info clearfix">
                                         <li>
                                             <h5>Head Office</h5>
-                                            <p>Tiruchengode, Tamil Nadu — [TO BE CONFIRMED]</p>
+                                            <p>8-3-43/1, Nanthavanam Street, Jalakantapuram, Mettur Tk, Salem Dt-636501</p>
                                         </li>
                                         <li>
                                             <h5>Phone / IFSC</h5>
@@ -585,7 +594,7 @@
                                         </li>
                                         <li>
                                             <h5>Email</h5>
-                                            <p>[TO BE CONFIRMED]</p>
+                                            <p><a href="mailto:gm@thiruvalluvartcb.bank.in">gm@thiruvalluvartcb.bank.in</a></p>
                                         </li>
                                     </ul>
                                 </div>
@@ -649,5 +658,7 @@
     <!-- main-js -->
     <script src="assets/js/script.js"></script>
 
+<script src="assets/i18n/ta.js?v=4"></script>
+<script src="assets/js/i18n.js?v=2"></script>
 </body><!-- End of .page_wrapper -->
 </html>

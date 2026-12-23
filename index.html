@@ -4,6 +4,13 @@
 <head>
     <meta charset="utf-8">
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <!-- Security policy. These two are the only security headers a static
+         page can set for itself. HSTS, X-Frame-Options, X-Content-Type-Options,
+         Permissions-Policy, COOP and CSP frame-ancestors MUST be sent as real
+         HTTP response headers - see .htaccess / _headers / SECURITY.md. -->
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; base-uri 'self'; object-src 'none'; form-action 'self'; script-src 'self'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com data:; img-src 'self' data:; connect-src 'self'; frame-src 'none'; upgrade-insecure-requests">
+    <meta name="referrer" content="strict-origin-when-cross-origin">
+
     <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=0">
 
     <title>Tiruchengode Co-operative Bank | Savings, Deposits, Loans &amp; Banking Services</title>
@@ -16,6 +23,8 @@
     <link
         href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,wght@0,400;0,500;0,700;1,400;1,500;1,700&display=swap"
         rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Tamil:wght@400;600;700&display=swap" rel="stylesheet">
     <link
         href="https://fonts.googleapis.com/css2?family=Merriweather+Sans:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;1,300;1,400;1,500;1,600;1,700;1,800&display=swap"
         rel="stylesheet">
@@ -31,7 +40,7 @@
     <link href="assets/css/color.css" rel="stylesheet">
     <link href="assets/css/style.css" rel="stylesheet">
     <link href="assets/css/responsive.css" rel="stylesheet">
-    <link href="assets/css/bank-fixes.css?v=10" rel="stylesheet">
+    <link href="assets/css/bank-fixes.css?v=11" rel="stylesheet">
 
 </head>
 
@@ -110,7 +119,7 @@
                                 </div>
                                 <div class="content-box">
                                     <h4>Banking Enquiry</h4>
-                                    <form action="contact.html" method="get" class="booking-form">
+                                    <form action="contact.html" method="post" class="booking-form">
                                         <div class="form-group">
                                             <input type="text" name="name" placeholder="Full Name" required="">
                                         </div>
@@ -128,10 +137,10 @@
                                 <div class="contact-info">
                                     <h4>Contact Info</h4>
                                     <ul>
-                                        <li>Tiruchengode, Tamil Nadu — [TO BE CONFIRMED]</li>
+                                        <li>Head Office: 8-3-43/1, Nanthavanam Street, Jalakantapuram, Mettur Tk, Salem Dt-636501</li>
                                         <li>Hours: Mon–Sat, 10:00 AM – 4:00 PM (Closed 2nd &amp; 4th Sat, Sun &amp; Holidays)</li>
                                         <li>Phone: [TO BE CONFIRMED]</li>
-                                        <li>Email: [TO BE CONFIRMED]</li>
+                                        <li>Email: gm@thiruvalluvartcb.bank.in</li>
                                     </ul>
                                 </div>
                                 <ul class="social-box">
@@ -222,7 +231,7 @@
                                                 <li><a href="service.html#faqs">Banking FAQ’s</a></li>
                                             </ul>
                                         </li>
-                                        <li class="dropdown"><a href="index.html#announcements">Notices</a>
+                                        <li class="dropdown"><a href="event-details.html">Notices</a>
                                             <ul>
                                                 <li><a href="index.html#announcements">What’s New &amp; Notices</a></li>
                                                 <li><a href="event-details.html">Interest Rate Circulars</a></li>
@@ -234,10 +243,10 @@
                             </nav>
                             <div class="menu-right-content clearfix">
                                 <div class="language-box">
-                                    <span class="text"><i class="flaticon-world"></i>Eng</span>
+                                    <span class="text"><i class="flaticon-world"></i><span class="lang-current">Eng</span></span>
                                     <ul class="language-list clearfix">
-                                        <li><a href="index.html">Eng</a></li>
-                                        <li><a href="contact.html">Tamil [TBC]</a></li>
+                                        <li><a href="#" data-lang-option="en">English</a></li>
+                                        <li><a href="#" data-lang-option="ta" lang="ta">தமிழ்</a></li>
                                     </ul>
                                 </div>
                                 <ul class="other-option clearfix">
@@ -265,10 +274,10 @@
                         <div class="live-news">
                             <div class="news-carousel owl-carousel owl-theme owl-dots-none">
                                 <div class="text">
-                                    <p>FD (1–2 yrs): 7.50% p.a. | Bulk (&gt; ₹3L): 8.25% | Sr. Citizens +0.25%*</p>
+                                    <p>Fixed Deposit: up to 8.00% p.a. | Recurring Deposit: up to 8.00% p.a. | Savings: 4.00% p.a.*</p>
                                 </div>
                                 <div class="text">
-                                    <p>Jewel Loan: 9% p.a. (up to ₹30L) | Housing &amp; Education: 12% p.a.* | TABCEDCO/TAMCO: 6% p.a.*</p>
+                                    <p>Jewel Loan: 9% p.a. (up to ₹40L) | Housing &amp; Education: 12% p.a.* | TABCEDCO/TAMCO: 6% p.a.*</p>
                                 </div>
                                 <div class="text">
                                     <p>Deposits insured up to ₹5 Lakh (DICGC) | Never share OTP or PIN.</p>
@@ -295,10 +304,10 @@
                             </nav>
                             <div class="menu-right-content clearfix">
                                 <div class="language-box">
-                                    <span class="text"><i class="flaticon-world"></i>Eng</span>
+                                    <span class="text"><i class="flaticon-world"></i><span class="lang-current">Eng</span></span>
                                     <ul class="language-list clearfix">
-                                        <li><a href="index.html">Eng</a></li>
-                                        <li><a href="contact.html">Tamil [TBC]</a></li>
+                                        <li><a href="#" data-lang-option="en">English</a></li>
+                                        <li><a href="#" data-lang-option="ta" lang="ta">தமிழ்</a></li>
                                     </ul>
                                 </div>
                                 <ul class="other-option clearfix">
@@ -331,10 +340,10 @@
                 <div class="contact-info">
                     <h4>Contact Info</h4>
                     <ul>
-                        <li>Tiruchengode, Tamil Nadu — [TO BE CONFIRMED]</li>
+                        <li>Head Office: 8-3-43/1, Nanthavanam Street, Jalakantapuram, Mettur Tk, Salem Dt-636501</li>
                         <li>Mon–Sat: 10:00 AM – 4:00 PM (Closed 2nd &amp; 4th Sat)</li>
                         <li>Phone: [TO BE CONFIRMED]</li>
-                        <li>Email: [TO BE CONFIRMED]</li>
+                        <li>Email: gm@thiruvalluvartcb.bank.in</li>
                     </ul>
                 </div>
                 <div class="social-links">
@@ -367,8 +376,8 @@
                     <div class="image-layer" style="background-image:url(assets/images/banner/banner-2.jpg?v=3)"></div>
                     <div class="auto-container">
                         <div class="content-box">
-                            <h1>Attractive Deposits <br />Up to 8.25% p.a.*</h1>
-                            <p>Savings (2.75%), Current, Recurring (7.50%), Fixed Deposits (up to 7.50%), and extra 0.25% p.a. for Senior Citizens on retail FDs. Insured up to ₹5 Lakh under DICGC.</p>
+                            <h1>Attractive Deposits <br />Up to 8.00% p.a.*</h1>
+                            <p>Savings (4.00%), Current, Recurring (up to 8.00%) and Fixed Deposits (up to 8.00%) on retail FDs. Insured up to ₹5 Lakh under DICGC.</p>
                             <div class="btn-box">
                                 <a href="departments.html#deposit-rates" class="theme-btn">View Deposit Rates</a>
                             </div>
@@ -407,7 +416,7 @@
                                         <div class="title-shape"></div>
                                     </div>
                                     <div class="text">
-                                        <p>Deposits insured up to ₹5 Lakh per depositor under DICGC rules. Senior citizens receive an extra 0.25% p.a. on retail fixed deposits.*</p>
+                                        <p>Deposits insured up to ₹5 Lakh per depositor under DICGC rules.*</p>
                                         <a href="departments.html#deposit-rates" class="theme-btn style-two">Interest Rate Chart</a>
                                     </div>
                                 </div>
@@ -419,7 +428,7 @@
                                     <div class="service-block-two">
                                         <div class="inner-box">
                                             <div class="text">
-                                                <h6>2.75% p.a.*</h6>
+                                                <h6>4.00% p.a.*</h6>
                                                 <h4><a href="departments.html#savings">Savings Accounts</a></h4>
                                                 <div class="icon-box"><i class="fas fa-piggy-bank"></i></div>
                                             </div>
@@ -443,7 +452,7 @@
                                     <div class="service-block-two">
                                         <div class="inner-box">
                                             <div class="text">
-                                                <h6>Up to 7.50% / 8.25%*</h6>
+                                                <h6>Up to 8.00%*</h6>
                                                 <h4><a href="departments.html#fd">Fixed Deposits</a></h4>
                                                 <div class="icon-box"><i class="fas fa-landmark"></i></div>
                                             </div>
@@ -455,7 +464,7 @@
                                     <div class="service-block-two">
                                         <div class="inner-box">
                                             <div class="text">
-                                                <h6>7.50% p.a.*</h6>
+                                                <h6>Up to 8.00% p.a.*</h6>
                                                 <h4><a href="departments.html#rd">Recurring Deposits</a></h4>
                                                 <div class="icon-box"><i class="fas fa-calendar-check"></i></div>
                                             </div>
@@ -494,7 +503,7 @@
                             </div>
                             <div class="overlay-content">
                                 <div class="icon-box"><i class="flaticon-diamond"></i></div>
-                                <p>Jewel Loan at 9% p.a. (max ₹30,00,000, 6–12 months) &amp; Loan Against Deposits at 9% p.a. (max ₹10,00,000).*</p>
+                                <p>Jewel Loan at 9% p.a. (max ₹40,00,000, 6–12 months) &amp; Loan Against Deposits at 9% p.a. (max ₹10,00,000).*</p>
                                 <div class="text">
                                     <h4>Jewel &amp; Deposit Loans</h4>
                                     <a href="departments.html#loans">Read More</a>
@@ -1067,21 +1076,21 @@
                                     <div class="inner-box">
                                         <div class="image-box">
                                             <figure class="image"><img src="assets/images/resource/schedule-4.jpg?v=3"
-                                                    alt="Senior Citizen Fixed Deposit Benefit"></figure>
+                                                    alt="Fixed Deposit Interest Rates"></figure>
                                             <div class="text">
                                                 <div class="category">
                                                     <p><i class="flaticon-star"></i>Fixed Deposit</p>
                                                 </div>
-                                                <h3><a href="departments.html#deposit-rates">Senior Citizens Earn Extra 0.25% p.a. on Retail Fixed Deposits*</a></h3>
+                                                <h3><a href="departments.html#deposit-rates">Fixed and Recurring Deposits Earn Up to 8.00% p.a.*</a></h3>
                                             </div>
                                         </div>
                                         <div class="lower-content">
                                             <div class="date">
-                                                <h3>7.50%<span>1–2 YRS</span></h3>
+                                                <h3>8.00%<span>FD / RD*</span></h3>
                                             </div>
                                             <ul class="post-info clearfix">
-                                                <li><i class="fas fa-chart-line"></i>Bulk (&gt; ₹3 Lakh): 8.25% p.a.</li>
-                                                <li><i class="fas fa-sync-alt"></i>Recurring Deposit: 7.50% p.a.</li>
+                                                <li><i class="fas fa-chart-line"></i>Savings Account: 4.00% p.a.</li>
+                                                <li><i class="fas fa-sync-alt"></i>Recurring Deposit: up to 8.00% p.a.</li>
                                             </ul>
                                             <div class="icon-box"><i class="fas fa-percentage"></i></div>
                                         </div>
@@ -1139,9 +1148,9 @@
                                                 class="flaticon-star"></i>Deposits</a></div>
                                     <div class="text">
                                         <div class="post-date">
-                                            <h3>7.50%<span>p.a.*</span></h3>
+                                            <h3>8.00%<span>p.a.*</span></h3>
                                         </div>
-                                        <h4><a href="event-details.html">Deposit Rates: FD up to 7.50%, Bulk 8.25%, Extra 0.25% for Senior Citizens</a></h4>
+                                        <h4><a href="event-details.html">Deposit Rates: FD and RD up to 8.00%, Savings 4.00%</a></h4>
                                         <ul class="post-info clearfix">
                                             <li><i class="far fa-user"></i><a href="event-details.html">Rate Notice</a></li>
                                             <li><i class="far fa-clock"></i><a href="departments.html#deposit-rates">View Table</a></li>
@@ -1163,7 +1172,7 @@
                                         <div class="post-date">
                                             <h3>9%<span>p.a.*</span></h3>
                                         </div>
-                                        <h4><a href="event-details.html">Jewel Loan (9%, max ₹30L), Housing (12%), TABCEDCO &amp; TAMCO (6%)</a></h4>
+                                        <h4><a href="event-details.html">Jewel Loan (9%, max ₹40L), Housing (12%), TABCEDCO &amp; TAMCO (6%)</a></h4>
                                         <ul class="post-info clearfix">
                                             <li><i class="far fa-user"></i><a href="event-details.html">Credit Desk</a></li>
                                             <li><i class="far fa-clock"></i><a href="departments.html#loan-rates">View Rates</a></li>
@@ -1310,7 +1319,7 @@
                             <div class="funfact-block-one">
                                 <div class="inner-box">
                                     <div class="count-outer">
-                                        <span>7.50%</span>
+                                        <span>8.00%</span>
                                     </div>
                                     <h4>FD (1–2 Yrs) &amp; RD Rate p.a.*</h4>
                                 </div>
@@ -1320,9 +1329,9 @@
                             <div class="funfact-block-one">
                                 <div class="inner-box">
                                     <div class="count-outer">
-                                        <span>8.25%</span>
+                                        <span>4.00%</span>
                                     </div>
-                                    <h4>Bulk Deposit (&gt; ₹3 Lakh)*</h4>
+                                    <h4>Savings Rate p.a.*</h4>
                                 </div>
                             </div>
                         </div>
@@ -1342,7 +1351,7 @@
                                     <div class="count-outer">
                                         <span>9.00%</span>
                                     </div>
-                                    <h4>Jewel Loan (up to ₹30L)*</h4>
+                                    <h4>Jewel Loan (up to ₹40L)*</h4>
                                 </div>
                             </div>
                         </div>
@@ -1378,7 +1387,7 @@
                                             <div class="overlay-content">
                                                 <h4>Email Us</h4>
                                                 <p>Official bank email:</p>
-                                                <a href="contact.html">[TO BE CONFIRMED]</a>
+                                                <a href="mailto:gm@thiruvalluvartcb.bank.in">gm@thiruvalluvartcb.bank.in</a>
                                             </div>
                                         </div>
                                     </div>
@@ -1426,7 +1435,7 @@
                                             <div class="overlay-content">
                                                 <h4>Head Office &amp; IFSC</h4>
                                                 <p>Address &amp; IFSC code:</p>
-                                                <a href="contact.html#branches">[TO BE CONFIRMED]</a>
+                                                <a href="contact.html#branches">Jalakantapuram, Salem Dt-636501 &nbsp;|&nbsp; IFSC: [TO BE CONFIRMED]</a>
                                             </div>
                                         </div>
                                     </div>
@@ -1436,7 +1445,7 @@
                     </div>
                 </div>
                 <div class="form-block">
-                    <form action="contact.html" method="get" class="contact-form">
+                    <form action="contact.html" method="post" class="contact-form">
                         <div class="row clearfix">
                             <div class="col-lg-4 col-md-6 col-sm-12 form-group">
                                 <input type="text" name="name" placeholder="Your Name*" required="">
@@ -1496,7 +1505,7 @@
                                         <div class="twitter-box">
                                             <div class="icon-box"><i class="fas fa-headset"></i></div>
                                             <h5><i class="far fa-envelope"></i>RBI Ombudsman</h5>
-                                            <p>Unresolved complaints after 30 days may be escalated at <a href="https://cms.rbi.org.in" target="_blank" rel="noopener">cms.rbi.org.in</a>.</p>
+                                            <p>Unresolved complaints after 30 days may be escalated at <a href="https://cms.rbi.org.in" target="_blank" rel="noopener noreferrer">cms.rbi.org.in</a>.</p>
                                         </div>
                                     </div>
                                 </div>
@@ -1509,13 +1518,13 @@
                                 </div>
                                 <div class="widget-content">
                                     <ul class="links-list clearfix">
-                                        <li><a href="about.html">About Us</a></li>
+                                        <li><a href="about.html">About Us &amp; Mission</a></li>
                                         <li><a href="departments.html#savings">Savings Accounts</a></li>
                                         <li><a href="departments.html#current">Current Accounts</a></li>
-                                        <li><a href="departments.html#deposit-rates">Deposit Rates</a></li>
+                                        <li><a href="departments.html#deposit-rates">Deposit Interest Rates</a></li>
                                         <li><a href="departments.html#loan-rates">Loan Interest Rates</a></li>
                                         <li><a href="service.html">Banking Services</a></li>
-                                        <li><a href="tourism-travel.html">NEFT / RTGS / PPS</a></li>
+                                        <li><a href="tourism-travel.html">NEFT / RTGS / PPS &amp; Lockers</a></li>
                                         <li><a href="index.html#downloads">Downloads &amp; Forms</a></li>
                                         <li><a href="service.html#faqs">Banking FAQ’s</a></li>
                                         <li><a href="contact.html#grievance">Lodge a Complaint</a></li>
@@ -1542,22 +1551,22 @@
                                     <div class="post-inner">
                                         <div class="post">
                                             <div class="post-date">
-                                                <h3>7.50%<span>FD/RD*</span></h3>
+                                                <h3>8.00%<span>FD/RD*</span></h3>
                                             </div>
                                             <p><i class="far fa-bell"></i>Deposit Rates</p>
-                                            <h5><a href="departments.html#deposit-rates">Bulk (&gt; ₹3L): 8.25% | Extra 0.25% for Senior Citizens</a></h5>
+                                            <h5><a href="departments.html#deposit-rates">Fixed &amp; Recurring Deposits up to 8.00% p.a.</a></h5>
                                         </div>
                                         <div class="post">
                                             <div class="post-date">
                                                 <h3>9%<span>Jewel*</span></h3>
                                             </div>
                                             <p><i class="far fa-landmark"></i>Loan Schemes</p>
-                                            <h5><a href="departments.html#loan-rates">Jewel (9%, ₹30L), Housing (12%, ₹30L), TABCEDCO &amp; TAMCO (6%)</a></h5>
+                                            <h5><a href="departments.html#loan-rates">Jewel (9%, ₹40L), Housing (12%, ₹30L), TABCEDCO &amp; TAMCO (6%)</a></h5>
                                         </div>
                                     </div>
                                     <div class="subscribe-inner">
                                         <p>Enquire for Official Bank Updates &amp; Forms</p>
-                                        <form action="contact.html" method="get" class="subscribe-form">
+                                        <form action="contact.html" method="post" class="subscribe-form">
                                             <div class="form-group">
                                                 <input type="email" name="email" placeholder="Email Address ..."
                                                     required="">
@@ -1575,7 +1584,7 @@
                 <div class="auto-container">
                     <div class="bottom-inner clearfix">
                         <div class="copyright pull-left">
-                            <p>&copy; Tiruchengode Co-operative Bank. All Rights Reserved. Head Office, Phone, Email &amp; IFSC: [TO BE CONFIRMED].</p>
+                            <p>&copy; Tiruchengode Co-operative Bank. All Rights Reserved. *Rates from reference schedule; verify with branch.</p>
                         </div>
                         <ul class="footer-nav clearfix pull-right">
                             <li><a href="service.html#faqs">FAQ’s</a></li>
@@ -1614,6 +1623,8 @@
     <!-- main-js -->
     <script src="assets/js/script.js"></script>
 
+<script src="assets/i18n/ta.js?v=4"></script>
+<script src="assets/js/i18n.js?v=2"></script>
 </body><!-- End of .page_wrapper -->
 
 </html>
