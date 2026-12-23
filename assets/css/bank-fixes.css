@@ -2085,3 +2085,19 @@ body,
     line-height: 24px;
   }
 }
+
+/* --------------------------------------------------------------------------
+   Rate tiles on event-details.html
+   The template pins the "%" sign with position:absolute; left:90px, which was
+   sized for its original two-character content. Our figures are four
+   characters ("8.00", "6-12"), so the symbol landed on top of the digits.
+   Let it flow inline instead; the markup now places it right after the number.
+   -------------------------------------------------------------------------- */
+.schedule-block-three .inner-box .schedule-date h2 .symple{
+    position: static;
+    left: auto;
+    top: auto;
+    font-size: 24px;
+    line-height: 1;
+    margin: 0 8px 0 2px;
+}
