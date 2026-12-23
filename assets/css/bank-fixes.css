@@ -2132,11 +2132,13 @@ html[lang="ta"] .main-menu .navigation > li > a{ letter-spacing: 0; }
    legibility quickly below 13px.
    -------------------------------------------------------------------------- */
 html[lang="ta"] .main-menu .navigation > li{
-    margin-right: 2px;
+    margin-right: 4px;
 }
 html[lang="ta"] .main-menu .navigation > li > a{
-    padding-right: 5px;
-    font-size: 13px;
+    padding-right: 9px;
+    /* font-size deliberately left at the English value: the menu now fits
+       because the Tamil labels themselves are shorter (see TCB_TA_NAV in
+       assets/i18n/ta.js), not because the type was shrunk. */
 }
 
 @media only screen and (max-width: 1400px){
@@ -2145,4 +2147,85 @@ html[lang="ta"] .main-menu .navigation > li > a{
         padding-right: 5px;
         font-size: 13px;
     }
+}
+
+/* --------------------------------------------------------------------------
+   Equal-height tiles
+   The number/value tiles sat at the same top edge but sized to their own
+   content, so one card growing to an extra line left the row ragged. Tamil
+   makes this obvious (one tile 116px against 88px for its neighbours), but it
+   is just as possible in English whenever a label gets longer.
+   Stretching each row makes every tile in it the height of the tallest.
+   -------------------------------------------------------------------------- */
+.funfact-content .row,
+.explore-style-two .row{
+    display: flex;
+    flex-wrap: wrap;
+    align-items: stretch;
+}
+.funfact-content .funfact-block,
+.explore-style-two .explore-block{
+    display: flex;
+}
+.funfact-content .funfact-block-one,
+.explore-style-two .explore-block-two{
+    width: 100%;
+}
+.funfact-content .funfact-block-one .inner-box{
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+.explore-style-two .explore-block-two .inner-box{
+    height: 100%;
+}
+
+/* Owl carousels: the stage is a row of absolutely sized items, so slides also
+   size to their own content. Flexing the stage evens them out. */
+.owl-carousel .owl-stage{
+    display: flex;
+    align-items: stretch;
+}
+.owl-carousel .owl-item{
+    display: flex;
+    flex-direction: column;
+}
+.owl-carousel .owl-item > div,
+.owl-carousel .owl-item > .single-item{
+    width: 100%;
+    height: 100%;
+}
+
+
+/* --------------------------------------------------------------------------
+   Rate ticker, Tamil
+   The slide is a fixed 748px and clips its overflow. The Tamil rate line
+   measured 833-845px, so the last scheme in each line was cut off mid-word.
+   Allow the line to wrap inside the slide instead of being truncated.
+   -------------------------------------------------------------------------- */
+html[lang="ta"] .main-header .header-down .live-news .text p,
+html[lang="ta"] .news-section .text p,
+html[lang="ta"] .owl-item .text p{
+    white-space: normal;
+    overflow-wrap: break-word;
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+
+/* --------------------------------------------------------------------------
+   History slides ("Foundation / Regulation / Today")
+   Two of these cards are visible side by side in the bxSlider viewport, and
+   their copy wraps to a different number of lines, so their bottom edges did
+   not line up: 122/146px in English and 146/170px in Tamil. bxSlider sets the
+   slide geometry inline, so a flex row cannot equalise them -- a min-height
+   per language is what holds. Values are the measured tallest card.
+   -------------------------------------------------------------------------- */
+.about-style-two .content_block_4 .content-box .right-column .hostory-slide .single-item{
+    min-height: 146px;
+}
+html[lang="ta"] .about-style-two .content_block_4 .content-box .right-column .hostory-slide .single-item{
+    min-height: 170px;
 }

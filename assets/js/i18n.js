@@ -26,6 +26,14 @@
 
     var KEY = "tcb-lang";
     var DICT = window.TCB_TA || {};
+    var NAV = window.TCB_TA_NAV || {};   // shorter forms for the menu strip
+    var NAV_SEL = ".main-menu .navigation > li > a";
+    /* Hero headings carry a <br /> that splits them across two display lines.
+       Tamil word order differs, so the break has to sit in a different place;
+       these forms keep it. They are scoped to the banner because the same
+       English text also appears as a single run in the footer. */
+    var HERO = window.TCB_TA_HERO || {};
+    var HERO_SEL = ".banner-carousel h1, .banner-section h1";
     var textNodes = [];      // [node, originalNodeValue]
     var elements = [];       // [el, originalInnerHTML, key]
     var attrs = [];          // [el, attrName, originalValue]
@@ -59,8 +67,10 @@
             if (SKIP.test(el.nodeName)) continue;
             if (el.querySelector(CONTAINER)) continue;          // not a leaf
             var key = norm(el.textContent);
-            if (key && DICT[key]) {
-                elements.push([el, el.innerHTML, key]);
+            if (key && (DICT[key] || NAV[key] || HERO[key])) {
+                elements.push([el, el.innerHTML, key,
+                               el.matches(NAV_SEL) ? "nav"
+                             : el.matches(HERO_SEL) ? "hero" : ""]);
                 claimed.push(el);
             }
         }
@@ -126,7 +136,10 @@
                 if (first && first.tagName === "I" && !first.textContent.trim()) {
                     icon = first.outerHTML;
                 }
-                rec[0].innerHTML = icon + DICT[rec[2]];
+                var word = (rec[3] === "nav" && NAV[rec[2]]) ? NAV[rec[2]]
+                         : (rec[3] === "hero" && HERO[rec[2]]) ? HERO[rec[2]]
+                         : DICT[rec[2]];
+                rec[0].innerHTML = icon + word;
             } else {
                 rec[0].innerHTML = rec[1];
             }
@@ -151,6 +164,15 @@
         }
 
         try { localStorage.setItem(KEY, lang); } catch (e) { /* private mode */ }
+
+        /* The calculators write their own labels and units on every keystroke,
+           which would overwrite a translation. They listen for this instead of
+           being re-translated, so their output is built in the right language
+           to begin with. */
+        try {
+            document.dispatchEvent(new CustomEvent("tcb:langchange",
+                { detail: { lang: lang } }));
+        } catch (e) { /* very old browser: labels stay in English */ }
     }
 
     function init() {
