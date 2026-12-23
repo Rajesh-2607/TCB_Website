@@ -2101,3 +2101,48 @@ body,
     line-height: 1;
     margin: 0 8px 0 2px;
 }
+
+/* --------------------------------------------------------------------------
+   Tamil typography
+   Applied only while the page is in Tamil. Noto Sans Tamil renders the
+   script correctly; the Latin template font does not carry Tamil glyphs.
+   Tamil needs slightly more line height than Latin at the same size.
+   -------------------------------------------------------------------------- */
+html[lang="ta"] body,
+html[lang="ta"] h1, html[lang="ta"] h2, html[lang="ta"] h3,
+html[lang="ta"] h4, html[lang="ta"] h5, html[lang="ta"] h6,
+html[lang="ta"] .theme-btn,
+html[lang="ta"] input, html[lang="ta"] select, html[lang="ta"] textarea{
+    font-family: "Noto Sans Tamil", "Latha", "Nirmala UI", sans-serif;
+}
+html[lang="ta"] body{ line-height: 1.75; }
+html[lang="ta"] .main-menu .navigation > li > a{ letter-spacing: 0; }
+
+/* The language menu item showing its own name always renders in Tamil */
+.language-list [lang="ta"]{
+    font-family: "Noto Sans Tamil", "Latha", "Nirmala UI", sans-serif;
+}
+
+/* --------------------------------------------------------------------------
+   Tamil header fit
+   Tamil renders about 38% wider than the English equivalent, which pushed the
+   main menu left until it overlapped the logo (nav started at x=321 while the
+   logo ran to x=386). Tightening the per-item spacing recovers ~78px, which
+   clears it. Spacing is reduced rather than font-size: Tamil script loses
+   legibility quickly below 13px.
+   -------------------------------------------------------------------------- */
+html[lang="ta"] .main-menu .navigation > li{
+    margin-right: 2px;
+}
+html[lang="ta"] .main-menu .navigation > li > a{
+    padding-right: 5px;
+    font-size: 13px;
+}
+
+@media only screen and (max-width: 1400px){
+    html[lang="ta"] .main-menu .navigation > li{ margin-right: 2px; }
+    html[lang="ta"] .main-menu .navigation > li > a{
+        padding-right: 5px;
+        font-size: 13px;
+    }
+}
